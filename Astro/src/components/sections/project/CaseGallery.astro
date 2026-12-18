@@ -1,0 +1,28 @@
+---
+/** Gallery: two side-by-side figures, then a full-width one (any further images repeat that pattern). */
+import type { Project } from '../../../lib/strapi';
+
+interface Props {
+  project: Project;
+}
+const { project } = Astro.props;
+const figures = (project.gallery ?? []).filter((item) => item.image?.url);
+---
+
+{figures.length > 0 && (
+<section class="case-gallery-section">
+<div class="container-main">
+<div class="case-gallery">
+{figures.map((item, i) => {
+  const wide = i % 3 === 2;
+  return (
+<figure class={wide ? 'case-fig is-full' : 'case-fig'}>
+<div class={wide ? 'case-fig-img is-wide' : 'case-fig-img'}><img alt={item.caption || item.image?.alternativeText || ''} class="case-fig-image" src={item.image?.url}/></div>
+<p class="case-caption">{item.caption}</p>
+</figure>
+  );
+})}
+</div>
+</div>
+</section>
+)}

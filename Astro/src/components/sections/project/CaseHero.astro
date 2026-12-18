@@ -1,0 +1,46 @@
+---
+import type { Project } from '../../../lib/strapi';
+
+interface Props {
+  project: Project;
+}
+const { project } = Astro.props;
+const meta = [
+  { label: 'Client', value: project.client, className: 'case-meta-cell' },
+  { label: 'Year', value: project.year, className: 'case-meta-cell is-line' },
+  { label: 'Services', value: project.services, className: 'case-meta-cell is-line is-third' },
+  { label: 'Team', value: project.team, className: 'case-meta-cell is-line is-fourth' },
+];
+const hero = project.heroImage ?? project.coverImage;
+---
+
+<section class="section_page-hero is-case">
+<div class="page-hero-bg"><img alt="" class="page-hero-bg-image" src={hero?.url}/>
+<div class="page-hero-overlay"></div>
+</div>
+<div aria-hidden="true" class="page-hero-rules">
+<div class="page-hero-rule"></div>
+<div class="page-hero-rule"></div>
+<div class="page-hero-rule"></div>
+<div class="page-hero-rule is-last"></div>
+</div>
+<div class="container-main">
+<nav aria-label="Breadcrumb" class="page-hero-crumb">
+<a class="page-hero-crumb-link" href="/">Home</a><span aria-hidden="true">/</span>
+<a class="page-hero-crumb-link" href="/work">Work</a><span aria-hidden="true">/</span>
+<p aria-current="page" class="case-crumb-current">{project.name}</p>
+</nav>
+<h1 class="page-hero-word" id="ph-title">{project.name}</h1>
+<div class="case-lead-wrap page-hero-lead-wrap">
+<p class="page-hero-lead case-lead-inline text-color-accent">{project.lead}</p>
+<p class="page-hero-lead case-lead-inline text-color-muted">{project.leadMuted}</p>
+</div>
+<div class="case-meta">
+{meta.map((cell) => (
+<div class={cell.className}><span class="case-meta-label">{cell.label}</span>
+<p class="case-meta-value">{cell.value}</p>
+</div>
+))}
+</div>
+</div>
+</section>

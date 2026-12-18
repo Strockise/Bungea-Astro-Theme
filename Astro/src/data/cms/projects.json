@@ -1,0 +1,1143 @@
+[
+  {
+    "documentId": "vk7tewvkaefqkuwbq35kkqpb",
+    "name": "Fieldnote",
+    "slug": "fieldnote",
+    "category": "Brand",
+    "discipline": "Brand Strategy & Identity",
+    "year": 2026,
+    "sortOrder": 1,
+    "client": "Fieldnote, Brooklyn",
+    "services": "Strategy · Identity · Packaging · Web",
+    "team": "6 people · 14 weeks",
+    "lead": "A field-journal brand for people who notice things — ",
+    "leadMuted": "built from naming to packaging in fourteen weeks.",
+    "challengeHeading": "Fieldnote made beautiful notebooks that looked like everyone else’s on the shelf.",
+    "challengeBody": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Founded by two Brooklyn illustrators, Fieldnote had a loyal following and a product people loved — but a brand that disappeared next to bigger stationery names. Retail partners asked for a clearer story; the founders wanted to grow without losing the hand-made feel."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "The brief: make Fieldnote recognisable from across a shop, in a square inch of Instagram, and on a 40-page wholesale catalogue — with one system."
+          }
+        ]
+      }
+    ],
+    "approachHeading": "We built the brand around the act of noticing.",
+    "approachBody": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Every element frames something — a corner mark that crops photography, a grid borrowed from survey maps, and a wordmark with a single open counter, like a viewfinder. Colour comes from field guides: deep ink blue, moss, and a signal yellow used only for the details people miss."
+          }
+        ]
+      }
+    ],
+    "outcomeHeading": "A brand retailers ask for by name.",
+    "outcomeBody": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Fieldnote launched the new identity in March 2026 across 140 stockists. Within one quarter the company closed its Series A, and three investors mentioned the brand in their first call."
+          }
+        ]
+      }
+    ],
+    "quote": "“BUNGEA gave us a brand that finally matches the product.”",
+    "quoteAuthor": "Claus Hansen — CEO, Fieldnote",
+    "metaDescription": "Fieldnote: brand strategy, identity, packaging and web for a Brooklyn field-journal brand for people who notice things. A Bungea case study, start to finish.",
+    "createdAt": "2026-12-18T15:04:14.768Z",
+    "coverImage": {
+      "url": "/cms/work_cover_fieldnote_09b08678b3.webp",
+      "alternativeText": "Fieldnote",
+      "caption": "",
+      "width": 1200,
+      "height": 900
+    },
+    "heroImage": {
+      "url": "/cms/case_fieldnote_hero_81a2e52295.webp",
+      "alternativeText": "Fieldnote",
+      "caption": "",
+      "width": 1920,
+      "height": 1200
+    },
+    "bannerImage": {
+      "url": "/cms/case_fieldnote_banner_722ff4b40d.webp",
+      "alternativeText": "Fieldnote",
+      "caption": "",
+      "width": 1920,
+      "height": 823
+    },
+    "ogImage": {
+      "url": "/cms/og_fieldnote_14bb662d53.jpeg",
+      "alternativeText": "Fieldnote",
+      "caption": "",
+      "width": 1200,
+      "height": 630
+    },
+    "gallery": [
+      {
+        "caption": "Packaging — kraft pouch, ink-blue foil",
+        "image": {
+          "url": "/cms/work_cover_fieldnote_09b08678b3.webp",
+          "alternativeText": "Fieldnote",
+          "caption": "",
+          "width": 1200,
+          "height": 900
+        }
+      },
+      {
+        "caption": "Product photography — Fieldnote ink",
+        "image": {
+          "url": "/cms/case_fieldnote_ink_14ad479896.webp",
+          "alternativeText": "Product photography — Fieldnote ink",
+          "caption": "",
+          "width": 1000,
+          "height": 1000
+        }
+      },
+      {
+        "caption": "fieldnote.co — the new e-commerce site",
+        "image": {
+          "url": "/cms/case_fieldnote_site_7156da555c.webp",
+          "alternativeText": "fieldnote.co — the new e-commerce site",
+          "caption": "",
+          "width": 1920,
+          "height": 960
+        }
+      }
+    ],
+    "deliverables": [
+      {
+        "text": "Positioning & naming system"
+      },
+      {
+        "text": "Wordmark & viewfinder symbol"
+      },
+      {
+        "text": "Packaging for 18 SKUs"
+      },
+      {
+        "text": "E-commerce website"
+      },
+      {
+        "text": "Photography art direction"
+      },
+      {
+        "text": "Brand guidelines (84 pages)"
+      }
+    ],
+    "metrics": [
+      {
+        "value": "$12M",
+        "label": "Series A secured"
+      },
+      {
+        "value": "+64%",
+        "label": "Wholesale orders"
+      },
+      {
+        "value": "4.8x",
+        "label": "Social engagement"
+      }
+    ],
+    "nextProject": {
+      "documentId": "qbck7vlvetclhmmsgg5cis5x",
+      "name": "Arcadia Living",
+      "slug": "arcadia-living",
+      "discipline": "Web Design & E-commerce"
+    }
+  },
+  {
+    "documentId": "qbck7vlvetclhmmsgg5cis5x",
+    "name": "Arcadia Living",
+    "slug": "arcadia-living",
+    "category": "Digital",
+    "discipline": "Web Design & E-commerce",
+    "year": 2025,
+    "sortOrder": 2,
+    "client": "Arcadia Living, Portland",
+    "services": "UX · Web design · E-commerce · Photography",
+    "team": "5 people · 12 weeks",
+    "lead": "A calmer way to shop for slow, handmade furniture — ",
+    "leadMuted": "designed and built in twelve weeks.",
+    "challengeHeading": "Furniture shoppers were overwhelmed by endless catalogues.",
+    "challengeBody": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Arcadia builds slow, handmade furniture, but its old store looked like every fast-furniture catalogue. Customers scrolled past the story and left without buying."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "The brief: a store that slows people down and sells the craft."
+          }
+        ]
+      }
+    ],
+    "approachHeading": "We designed the store like a showroom walk.",
+    "approachBody": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Fewer products per page, larger photography, and a materials-first product page. Checkout stayed three steps long, while the content explains each piece's maker and wood."
+          }
+        ]
+      }
+    ],
+    "outcomeHeading": "A store that sells like a showroom.",
+    "outcomeBody": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "The new store launched in September 2025. Average order value rose within the first quarter and returns fell as customers understood what they were buying."
+          }
+        ]
+      }
+    ],
+    "quote": "“Our website finally feels like walking into our workshop.”",
+    "quoteAuthor": "Marta Ellison — Founder, Arcadia Living",
+    "metaDescription": "Arcadia Living: a calmer e-commerce site for slow, handmade furniture from Portland, with new photos. A Bungea case study on challenge, approach and outcome.",
+    "createdAt": "2026-12-18T15:04:15.901Z",
+    "coverImage": {
+      "url": "/cms/work_cover_arcadia_0651306ac2.webp",
+      "alternativeText": "Arcadia Living",
+      "caption": "",
+      "width": 1200,
+      "height": 1500
+    },
+    "heroImage": {
+      "url": "/cms/work_cover_arcadia_0651306ac2.webp",
+      "alternativeText": "Arcadia Living",
+      "caption": "",
+      "width": 1200,
+      "height": 1500
+    },
+    "bannerImage": {
+      "url": "/cms/work_cover_arcadia_0651306ac2.webp",
+      "alternativeText": "Arcadia Living",
+      "caption": "",
+      "width": 1200,
+      "height": 1500
+    },
+    "ogImage": {
+      "url": "/cms/og_arcadia_living_dd7abfa334.jpeg",
+      "alternativeText": "Arcadia Living",
+      "caption": "",
+      "width": 1200,
+      "height": 630
+    },
+    "gallery": [
+      {
+        "caption": "Showroom — oak, linen, daylight",
+        "image": {
+          "url": "/cms/work_cover_arcadia_0651306ac2.webp",
+          "alternativeText": "Arcadia Living",
+          "caption": "",
+          "width": 1200,
+          "height": 1500
+        }
+      },
+      {
+        "caption": "Product page — materials first",
+        "image": {
+          "url": "/cms/work_cover_verde_5c8a93039f.webp",
+          "alternativeText": "Product page — materials first",
+          "caption": "",
+          "width": 1200,
+          "height": 900
+        }
+      },
+      {
+        "caption": "arcadialiving.co — the new store",
+        "image": {
+          "url": "/cms/work_cover_arcadia_0651306ac2.webp",
+          "alternativeText": "Arcadia Living",
+          "caption": "",
+          "width": 1200,
+          "height": 1500
+        }
+      }
+    ],
+    "deliverables": [
+      {
+        "text": "UX audit & research"
+      },
+      {
+        "text": "Information architecture"
+      },
+      {
+        "text": "Web design system"
+      },
+      {
+        "text": "Shopify build"
+      },
+      {
+        "text": "Product photography"
+      },
+      {
+        "text": "Launch email series"
+      }
+    ],
+    "metrics": [
+      {
+        "value": "+38%",
+        "label": "Average order value"
+      },
+      {
+        "value": "-22%",
+        "label": "Return rate"
+      },
+      {
+        "value": "2.1x",
+        "label": "Conversion rate"
+      }
+    ],
+    "nextProject": {
+      "documentId": "bo76ltck4rbxjctbifm5uan8",
+      "name": "Northwind Travel",
+      "slug": "northwind-travel",
+      "discipline": "Campaign & Art Direction"
+    }
+  },
+  {
+    "documentId": "bo76ltck4rbxjctbifm5uan8",
+    "name": "Northwind Travel",
+    "slug": "northwind-travel",
+    "category": "Campaign",
+    "discipline": "Campaign & Art Direction",
+    "year": 2025,
+    "sortOrder": 3,
+    "client": "Northwind Travel, Copenhagen",
+    "services": "Campaign · Art direction · Photography · Film",
+    "team": "8 people · 10 weeks",
+    "lead": "“Go Further North” — a campaign shot across four coastlines — ",
+    "leadMuted": "from concept to launch in ten weeks.",
+    "challengeHeading": "Northwind needed a reason to be chosen over cheaper beaches.",
+    "challengeBody": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Northwind sells cold-water coastal trips in a market full of sunshine promises. Bookings were seasonal and price-led."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "The brief: a campaign that makes the north the destination."
+          }
+        ]
+      }
+    ],
+    "approachHeading": "We shot the north the way travellers remember it.",
+    "approachBody": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Four coastlines, one crew, twelve days. Still, honest photography and a film cut to sound rather than voice-over, with a simple line: Go Further North."
+          }
+        ]
+      }
+    ],
+    "outcomeHeading": "A season that sold out early.",
+    "outcomeBody": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "The campaign ran from March 2025. Northern routes sold out six weeks ahead of schedule and direct bookings overtook agency sales for the first time."
+          }
+        ]
+      }
+    ],
+    "quote": "“People stopped asking for discounts and started asking for dates.”",
+    "quoteAuthor": "Freya Lund — Head of Marketing, Northwind",
+    "metaDescription": "Northwind Travel: the Go Further North campaign, shot on four coastlines for a Copenhagen travel brand. A Bungea case study on challenge, approach and outcome.",
+    "createdAt": "2026-12-18T15:04:16.887Z",
+    "coverImage": {
+      "url": "/cms/work_cover_northwind_cdefeadda6.webp",
+      "alternativeText": "Northwind Travel",
+      "caption": "",
+      "width": 720,
+      "height": 900
+    },
+    "heroImage": {
+      "url": "/cms/work_cover_northwind_cdefeadda6.webp",
+      "alternativeText": "Northwind Travel",
+      "caption": "",
+      "width": 720,
+      "height": 900
+    },
+    "bannerImage": {
+      "url": "/cms/work_cover_northwind_cdefeadda6.webp",
+      "alternativeText": "Northwind Travel",
+      "caption": "",
+      "width": 720,
+      "height": 900
+    },
+    "ogImage": {
+      "url": "/cms/og_northwind_travel_98f1c69998.jpeg",
+      "alternativeText": "Northwind Travel",
+      "caption": "",
+      "width": 1200,
+      "height": 630
+    },
+    "gallery": [
+      {
+        "caption": "Campaign still — the first coastline",
+        "image": {
+          "url": "/cms/work_cover_northwind_cdefeadda6.webp",
+          "alternativeText": "Northwind Travel",
+          "caption": "",
+          "width": 720,
+          "height": 900
+        }
+      },
+      {
+        "caption": "Campaign still — golden hour",
+        "image": {
+          "url": "/cms/work_cover_norte_47223ab4bb.webp",
+          "alternativeText": "Campaign still — golden hour",
+          "caption": "",
+          "width": 1200,
+          "height": 900
+        }
+      },
+      {
+        "caption": "Out-of-home — the northern route",
+        "image": {
+          "url": "/cms/work_cover_northwind_cdefeadda6.webp",
+          "alternativeText": "Northwind Travel",
+          "caption": "",
+          "width": 720,
+          "height": 900
+        }
+      }
+    ],
+    "deliverables": [
+      {
+        "text": "Campaign concept & line"
+      },
+      {
+        "text": "Art direction"
+      },
+      {
+        "text": "Photography (4 locations)"
+      },
+      {
+        "text": "60-second launch film"
+      },
+      {
+        "text": "Out-of-home & print"
+      },
+      {
+        "text": "Social toolkit"
+      }
+    ],
+    "metrics": [
+      {
+        "value": "6 wks",
+        "label": "Earlier sell-out"
+      },
+      {
+        "value": "+51%",
+        "label": "Direct bookings"
+      },
+      {
+        "value": "3.2M",
+        "label": "Campaign reach"
+      }
+    ],
+    "nextProject": {
+      "documentId": "mg70rsr8yv2yvshgx2k48zpp",
+      "name": "Solace Records",
+      "slug": "solace-records",
+      "discipline": "Identity & Motion System"
+    }
+  },
+  {
+    "documentId": "mg70rsr8yv2yvshgx2k48zpp",
+    "name": "Solace Records",
+    "slug": "solace-records",
+    "category": "Brand",
+    "discipline": "Identity & Motion System",
+    "year": 2024,
+    "sortOrder": 4,
+    "client": "Solace Records, London",
+    "services": "Identity · Motion · Cover system · Web",
+    "team": "5 people · 12 weeks",
+    "lead": "A living identity that reacts to every release — ",
+    "leadMuted": "one system, every sleeve.",
+    "challengeHeading": "A label with a hundred releases and no shared look.",
+    "challengeBody": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Solace had grown release by release with a different designer each time. The catalogue was loved, but the label itself was invisible."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "The brief: unify the label without flattening the artists."
+          }
+        ]
+      }
+    ],
+    "approachHeading": "We built an identity that listens.",
+    "approachBody": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "A modular grid and a type system whose motion responds to each record's tempo and key. Every release gets its own variation of one underlying system."
+          }
+        ]
+      }
+    ],
+    "outcomeHeading": "A label you can recognise in a thumbnail.",
+    "outcomeBody": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "The system rolled out across 14 releases in its first year. Streaming saves went up and the label signed its first major distribution deal."
+          }
+        ]
+      }
+    ],
+    "quote": "“Every sleeve is different and every one is unmistakably ours.”",
+    "quoteAuthor": "Jonas Reed — Label Director, Solace Records",
+    "metaDescription": "Solace Records: a living identity and motion system for a London label that reacts to every release. A Bungea case study on challenge, approach and outcome.",
+    "createdAt": "2026-12-18T15:04:18.106Z",
+    "coverImage": {
+      "url": "/cms/work_cover_solace_9abfcd74b4.webp",
+      "alternativeText": "Solace Records",
+      "caption": "",
+      "width": 1200,
+      "height": 900
+    },
+    "heroImage": {
+      "url": "/cms/work_cover_solace_9abfcd74b4.webp",
+      "alternativeText": "Solace Records",
+      "caption": "",
+      "width": 1200,
+      "height": 900
+    },
+    "bannerImage": {
+      "url": "/cms/work_cover_solace_9abfcd74b4.webp",
+      "alternativeText": "Solace Records",
+      "caption": "",
+      "width": 1200,
+      "height": 900
+    },
+    "ogImage": {
+      "url": "/cms/og_solace_records_ec6f4aee3a.jpeg",
+      "alternativeText": "Solace Records",
+      "caption": "",
+      "width": 1200,
+      "height": 630
+    },
+    "gallery": [
+      {
+        "caption": "Sleeve system — one grid, many records",
+        "image": {
+          "url": "/cms/work_cover_solace_9abfcd74b4.webp",
+          "alternativeText": "Solace Records",
+          "caption": "",
+          "width": 1200,
+          "height": 900
+        }
+      },
+      {
+        "caption": "Motion frame — release-day animation",
+        "image": {
+          "url": "/cms/work_cover_quanta_09b2d86635.webp",
+          "alternativeText": "Motion frame — release-day animation",
+          "caption": "",
+          "width": 1000,
+          "height": 750
+        }
+      },
+      {
+        "caption": "solacerecords.fm — the label site",
+        "image": {
+          "url": "/cms/work_cover_solace_9abfcd74b4.webp",
+          "alternativeText": "Solace Records",
+          "caption": "",
+          "width": 1200,
+          "height": 900
+        }
+      }
+    ],
+    "deliverables": [
+      {
+        "text": "Brand identity"
+      },
+      {
+        "text": "Generative cover system"
+      },
+      {
+        "text": "Motion toolkit"
+      },
+      {
+        "text": "Label website"
+      },
+      {
+        "text": "Merch templates"
+      },
+      {
+        "text": "Brand guidelines"
+      }
+    ],
+    "metrics": [
+      {
+        "value": "14",
+        "label": "Releases on the system"
+      },
+      {
+        "value": "+47%",
+        "label": "Streaming saves"
+      },
+      {
+        "value": "1",
+        "label": "Distribution deal signed"
+      }
+    ],
+    "nextProject": {
+      "documentId": "me2qjmp8sexi5jane1bobh5h",
+      "name": "Quanta Bank",
+      "slug": "quanta-bank",
+      "discipline": "Product Design & Design System"
+    }
+  },
+  {
+    "documentId": "me2qjmp8sexi5jane1bobh5h",
+    "name": "Quanta Bank",
+    "slug": "quanta-bank",
+    "category": "Product",
+    "discipline": "Product Design & Design System",
+    "year": 2024,
+    "sortOrder": 5,
+    "client": "Quanta Bank, New York",
+    "services": "Product design · Design system · Research",
+    "team": "7 people · 16 weeks",
+    "lead": "Banking for founders, rebuilt around one dashboard — ",
+    "leadMuted": "designed with fifty founders in sixteen weeks.",
+    "challengeHeading": "Founders were juggling five tools to see one number.",
+    "challengeBody": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Quanta's founders-first banking had strong rates but a fragmented app. Customers exported spreadsheets to answer simple questions about cash and runway."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "The brief: one dashboard that answers the founder's morning question."
+          }
+        ]
+      }
+    ],
+    "approachHeading": "We designed around the first five minutes of the day.",
+    "approachBody": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Fifty founder interviews led to a single dashboard: cash, runway, spend and approvals. A design system of 120 components keeps every squad aligned."
+          }
+        ]
+      }
+    ],
+    "outcomeHeading": "An app founders open every morning.",
+    "outcomeBody": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "The new dashboard shipped in May 2024. Weekly active use climbed and support tickets about reporting nearly disappeared."
+          }
+        ]
+      }
+    ],
+    "quote": "“We finally have a bank that thinks like a founder.”",
+    "quoteAuthor": "Dev Patel — COO, Quanta Bank",
+    "metaDescription": "Quanta Bank: banking for founders, rebuilt around one dashboard with new product design and a design system. A Bungea case study covering approach and outcome.",
+    "createdAt": "2026-12-18T15:04:18.341Z",
+    "coverImage": {
+      "url": "/cms/work_cover_quanta_09b2d86635.webp",
+      "alternativeText": "Motion frame — release-day animation",
+      "caption": "",
+      "width": 1000,
+      "height": 750
+    },
+    "heroImage": {
+      "url": "/cms/work_cover_quanta_09b2d86635.webp",
+      "alternativeText": "Motion frame — release-day animation",
+      "caption": "",
+      "width": 1000,
+      "height": 750
+    },
+    "bannerImage": {
+      "url": "/cms/work_cover_quanta_09b2d86635.webp",
+      "alternativeText": "Motion frame — release-day animation",
+      "caption": "",
+      "width": 1000,
+      "height": 750
+    },
+    "ogImage": {
+      "url": "/cms/og_quanta_bank_cb3384845c.jpeg",
+      "alternativeText": "Quanta Bank",
+      "caption": "",
+      "width": 1200,
+      "height": 630
+    },
+    "gallery": [
+      {
+        "caption": "Dashboard — cash, runway and spend in one view",
+        "image": {
+          "url": "/cms/work_cover_quanta_09b2d86635.webp",
+          "alternativeText": "Motion frame — release-day animation",
+          "caption": "",
+          "width": 1000,
+          "height": 750
+        }
+      },
+      {
+        "caption": "Design system — 120 components",
+        "image": {
+          "url": "/cms/work_cover_solace_9abfcd74b4.webp",
+          "alternativeText": "Solace Records",
+          "caption": "",
+          "width": 1200,
+          "height": 900
+        }
+      },
+      {
+        "caption": "Quanta web app — the full product",
+        "image": {
+          "url": "/cms/work_cover_quanta_09b2d86635.webp",
+          "alternativeText": "Motion frame — release-day animation",
+          "caption": "",
+          "width": 1000,
+          "height": 750
+        }
+      }
+    ],
+    "deliverables": [
+      {
+        "text": "Founder research"
+      },
+      {
+        "text": "Product strategy"
+      },
+      {
+        "text": "Dashboard redesign"
+      },
+      {
+        "text": "Design system (120 components)"
+      },
+      {
+        "text": "Prototype testing"
+      },
+      {
+        "text": "Developer handoff"
+      }
+    ],
+    "metrics": [
+      {
+        "value": "+72%",
+        "label": "Weekly active users"
+      },
+      {
+        "value": "-61%",
+        "label": "Reporting tickets"
+      },
+      {
+        "value": "120",
+        "label": "System components"
+      }
+    ],
+    "nextProject": {
+      "documentId": "ucn5xbuygzfw1c4agm1o89zb",
+      "name": "Verde Co.",
+      "slug": "verde-co",
+      "discipline": "Packaging & Social"
+    }
+  },
+  {
+    "documentId": "ucn5xbuygzfw1c4agm1o89zb",
+    "name": "Verde Co.",
+    "slug": "verde-co",
+    "category": "Brand",
+    "discipline": "Packaging & Social",
+    "year": 2023,
+    "sortOrder": 6,
+    "client": "Verde Co., Austin",
+    "services": "Packaging · Social · Photography",
+    "team": "4 people · 8 weeks",
+    "lead": "Apothecary packaging that sells itself on the shelf — ",
+    "leadMuted": "from sketch to shelf in eight weeks.",
+    "challengeHeading": "A good product hidden behind generic jars.",
+    "challengeBody": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Verde's herbal range outperformed its packaging. Stockists loved the products but shoppers walked past the shelf."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "The brief: packaging that does the selling."
+          }
+        ]
+      }
+    ],
+    "approachHeading": "We treated the shelf as the first screen.",
+    "approachBody": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Strong colour blocking, clear ingredient hierarchy and a label system flexible enough for twelve products. The same shapes became the social feed."
+          }
+        ]
+      }
+    ],
+    "outcomeHeading": "Packaging that sells itself.",
+    "outcomeBody": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "The range relaunched in autumn 2023 in 60 stores. Sell-through improved immediately and two national retailers asked to stock it."
+          }
+        ]
+      }
+    ],
+    "quote": "“The shelf finally does the talking for us.”",
+    "quoteAuthor": "Ana Ruiz — Founder, Verde Co.",
+    "metaDescription": "Verde Co.: apothecary packaging and social content for an Austin brand that sells itself on the shelf. A Bungea case study on challenge, approach and outcome.",
+    "createdAt": "2026-12-18T15:04:18.583Z",
+    "coverImage": {
+      "url": "/cms/work_cover_verde_5c8a93039f.webp",
+      "alternativeText": "Product page — materials first",
+      "caption": "",
+      "width": 1200,
+      "height": 900
+    },
+    "heroImage": {
+      "url": "/cms/work_cover_verde_5c8a93039f.webp",
+      "alternativeText": "Product page — materials first",
+      "caption": "",
+      "width": 1200,
+      "height": 900
+    },
+    "bannerImage": {
+      "url": "/cms/work_cover_verde_5c8a93039f.webp",
+      "alternativeText": "Product page — materials first",
+      "caption": "",
+      "width": 1200,
+      "height": 900
+    },
+    "ogImage": {
+      "url": "/cms/og_verde_co_f7201d5f8d.jpeg",
+      "alternativeText": "Verde Co.",
+      "caption": "",
+      "width": 1200,
+      "height": 630
+    },
+    "gallery": [
+      {
+        "caption": "Packaging — the full range",
+        "image": {
+          "url": "/cms/work_cover_verde_5c8a93039f.webp",
+          "alternativeText": "Product page — materials first",
+          "caption": "",
+          "width": 1200,
+          "height": 900
+        }
+      },
+      {
+        "caption": "Label — hand-set type, matte stock",
+        "image": {
+          "url": "/cms/work_cover_fieldnote_09b08678b3.webp",
+          "alternativeText": "Fieldnote",
+          "caption": "",
+          "width": 1200,
+          "height": 900
+        }
+      },
+      {
+        "caption": "Social — shelf-first content",
+        "image": {
+          "url": "/cms/work_cover_verde_5c8a93039f.webp",
+          "alternativeText": "Product page — materials first",
+          "caption": "",
+          "width": 1200,
+          "height": 900
+        }
+      }
+    ],
+    "deliverables": [
+      {
+        "text": "Packaging system"
+      },
+      {
+        "text": "Label design (12 SKUs)"
+      },
+      {
+        "text": "Photography"
+      },
+      {
+        "text": "Social templates"
+      },
+      {
+        "text": "Retail display"
+      },
+      {
+        "text": "Brand guidelines"
+      }
+    ],
+    "metrics": [
+      {
+        "value": "+55%",
+        "label": "Sell-through"
+      },
+      {
+        "value": "60",
+        "label": "Stores at launch"
+      },
+      {
+        "value": "2",
+        "label": "National retailers signed"
+      }
+    ],
+    "nextProject": {
+      "documentId": "eeqier4kjqbwjpiwa6vq2mdq",
+      "name": "Parallel",
+      "slug": "parallel",
+      "discipline": "Launch Site & Developer Brand"
+    }
+  },
+  {
+    "documentId": "eeqier4kjqbwjpiwa6vq2mdq",
+    "name": "Parallel",
+    "slug": "parallel",
+    "category": "Digital",
+    "discipline": "Launch Site & Developer Brand",
+    "year": 2026,
+    "sortOrder": 7,
+    "client": "Parallel, San Francisco",
+    "services": "Brand · Web design · Development",
+    "team": "6 people · 9 weeks",
+    "lead": "A launch page developers actually shared — ",
+    "leadMuted": "a brand and site in nine weeks.",
+    "challengeHeading": "A technical product that needed a human launch.",
+    "challengeBody": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Parallel's infrastructure was ahead of the market but its story was buried in docs. Developers needed a reason to try it before they read the manual."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "The brief: a launch they would share."
+          }
+        ]
+      }
+    ],
+    "approachHeading": "We made the product the hero.",
+    "approachBody": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "A live terminal on the first screen, sharp copy and a brand that borrows from the editor. Fast pages, no stock imagery and shareable moments throughout."
+          }
+        ]
+      }
+    ],
+    "outcomeHeading": "A launch developers shared.",
+    "outcomeBody": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "The site launched in January 2026 and was shared widely by developers on launch day, bringing thousands of sign-ups in the first week."
+          }
+        ]
+      }
+    ],
+    "quote": "“The launch page did what our docs never could.”",
+    "quoteAuthor": "Ira Kowalski — CEO, Parallel",
+    "metaDescription": "Parallel: a launch site and developer brand for a San Francisco startup, built in nine weeks that developers actually shared. A Bungea case study, start to end.",
+    "createdAt": "2026-12-18T15:04:19.163Z",
+    "coverImage": {
+      "url": "/cms/work_cover_parallel_fbcd4b4196.webp",
+      "alternativeText": "Parallel",
+      "caption": "",
+      "width": 1920,
+      "height": 822
+    },
+    "heroImage": {
+      "url": "/cms/work_cover_parallel_fbcd4b4196.webp",
+      "alternativeText": "Parallel",
+      "caption": "",
+      "width": 1920,
+      "height": 822
+    },
+    "bannerImage": {
+      "url": "/cms/work_cover_parallel_fbcd4b4196.webp",
+      "alternativeText": "Parallel",
+      "caption": "",
+      "width": 1920,
+      "height": 822
+    },
+    "ogImage": {
+      "url": "/cms/og_parallel_e6f2fa9fc7.jpeg",
+      "alternativeText": "Parallel",
+      "caption": "",
+      "width": 1200,
+      "height": 630
+    },
+    "gallery": [
+      {
+        "caption": "Brand — built for developers",
+        "image": {
+          "url": "/cms/work_cover_parallel_fbcd4b4196.webp",
+          "alternativeText": "Parallel",
+          "caption": "",
+          "width": 1920,
+          "height": 822
+        }
+      },
+      {
+        "caption": "Docs — code-first layout",
+        "image": {
+          "url": "/cms/work_cover_norte_47223ab4bb.webp",
+          "alternativeText": "Campaign still — golden hour",
+          "caption": "",
+          "width": 1200,
+          "height": 900
+        }
+      },
+      {
+        "caption": "parallel.dev — the launch site",
+        "image": {
+          "url": "/cms/work_cover_parallel_fbcd4b4196.webp",
+          "alternativeText": "Parallel",
+          "caption": "",
+          "width": 1920,
+          "height": 822
+        }
+      }
+    ],
+    "deliverables": [
+      {
+        "text": "Naming & positioning"
+      },
+      {
+        "text": "Brand identity"
+      },
+      {
+        "text": "Launch site design"
+      },
+      {
+        "text": "Interactive terminal"
+      },
+      {
+        "text": "Documentation theme"
+      },
+      {
+        "text": "Launch toolkit"
+      }
+    ],
+    "metrics": [
+      {
+        "value": "12k",
+        "label": "Sign-ups in week one"
+      },
+      {
+        "value": "#1",
+        "label": "Trending on launch day"
+      },
+      {
+        "value": "0.9s",
+        "label": "Page load"
+      }
+    ],
+    "nextProject": {
+      "documentId": "vk7tewvkaefqkuwbq35kkqpb",
+      "name": "Fieldnote",
+      "slug": "fieldnote",
+      "discipline": "Brand Strategy & Identity"
+    }
+  }
+]

@@ -1,0 +1,730 @@
+[
+  {
+    "documentId": "nuforj61a3kwg5unjv52id2r",
+    "title": "The brand that gets you to $1M will hold you back at $100M.",
+    "slug": "brand-at-scale",
+    "category": "Strategy",
+    "publishedDate": "2026-09-18",
+    "readTime": "6 min read",
+    "excerpt": "How to build brand systems that flex as you grow — without starting over every funding round.",
+    "featured": true,
+    "body": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Most early-stage brands are built for one job: get the first hundred customers to trust a company that barely exists. That’s the right job. The problem is what happens next — when the same logo, palette and tone of voice have to carry a product line, a sales team, three markets and a board."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "1. Early brands are optimised for attention"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "At the start you need to be noticed. That usually means one strong move: a loud colour, a clever name, a mascot. It works — until you need to say five things at once and the one move can’t stretch."
+          }
+        ]
+      },
+      {
+        "type": "quote",
+        "children": [
+          {
+            "type": "text",
+            "text": "A brand system isn’t a logo with rules. It’s a set of decisions your team can make without you in the room."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "2. Design the system, not the snapshot"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "When we rebuilt Quanta Bank, we didn’t start with a new logo. We started with the questions their marketing team asked us every week, and designed answers into the system:"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "A type scale that works on a billboard and a 320px banking app."
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Colour roles (signal, surface, ink) instead of “primary” and “secondary”."
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "A photography brief anyone can follow on a phone."
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Motion rules so every product team animates the same way."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "image": {
+          "url": "/cms/jr_article_figure_3c3786fd26.webp",
+          "alternativeText": "Black-and-white modern architecture with long shadows",
+          "caption": "Quanta’s system borrowed its grid from the bank’s own headquarters.",
+          "width": 1000,
+          "height": 625
+        },
+        "children": [
+          {
+            "type": "text",
+            "text": ""
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "3. Leave room on purpose"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "The best systems have deliberate gaps — places where a campaign, a partner or a new product can bring its own energy without breaking the whole. We call these “open slots”, and we design them as carefully as the fixed parts."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "4. Know when to rebuild"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "If your team is making one-off exceptions every week, your brand is telling you it’s outgrown itself. That’s not failure — it’s growth. Rebuild the system before the exceptions become the brand."
+          }
+        ]
+      }
+    ],
+    "seoTitle": "Brand at Scale",
+    "metaDescription": "The brand that gets you to $1M will hold you back at $100M. How to build brand systems that flex as you grow, without starting over every funding round.",
+    "createdAt": "2026-12-18T15:04:10.126Z",
+    "coverImage": {
+      "url": "/cms/jr_cover_brand_100m_f06e4c2fc3.webp",
+      "alternativeText": "Dark glass bottle on a stone plinth under low light",
+      "caption": "",
+      "width": 1600,
+      "height": 900
+    },
+    "ogImage": {
+      "url": "/cms/og_brand_at_scale_f47ebfcc1d.jpeg",
+      "alternativeText": "Brand at Scale",
+      "caption": "",
+      "width": 1200,
+      "height": 630
+    },
+    "author": {
+      "documentId": "xcfc4xscnif36y6u401yhsdh",
+      "name": "André Costa",
+      "role": "Strategist, BUNGEA°",
+      "bio": "Strategist at BUNGEA°. André has led positioning for 40+ brands, from seed-stage startups to listed banks.",
+      "image": {
+        "url": "/cms/v3_team_andre_costa_c0bc2acfec.webp",
+        "alternativeText": "André Costa",
+        "caption": "",
+        "width": 450,
+        "height": 600
+      }
+    }
+  },
+  {
+    "documentId": "blptkhiictaz23iajzlnh615",
+    "title": "How designers and developers can actually ship together.",
+    "slug": "designers-and-developers-ship-together",
+    "category": "Process",
+    "publishedDate": "2026-08-30",
+    "readTime": "5 min read",
+    "excerpt": "The handoff is where good work goes to die. Here’s how we removed it.",
+    "featured": false,
+    "body": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "The handoff is where good work goes to die. Here’s how we removed it."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "One team, one file"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "We stopped treating design and development as two phases. Designers and developers now sit in the same review from the first sketch, so nothing arrives as a surprise."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "Build in the open"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Every component is built in the browser as early as possible. If it can’t be built, we find out on day three, not week six."
+          }
+        ]
+      }
+    ],
+    "seoTitle": "Shipping Together",
+    "metaDescription": "The handoff is where good work goes to die. How our designers and developers ship together in one team, one file and one review, with no handoff in between.",
+    "createdAt": "2026-12-18T15:04:10.600Z",
+    "coverImage": {
+      "url": "/cms/jr_ship_together_107bf4b6c1.webp",
+      "alternativeText": "Night studio desk with monitors and warm neon light",
+      "caption": "",
+      "width": 800,
+      "height": 600
+    },
+    "ogImage": {
+      "url": "/cms/og_designers_and_developers_ship_together_e380aad842.jpeg",
+      "alternativeText": "Shipping Together",
+      "caption": "",
+      "width": 1200,
+      "height": 630
+    },
+    "author": {
+      "documentId": "xcfc4xscnif36y6u401yhsdh",
+      "name": "André Costa",
+      "role": "Strategist, BUNGEA°",
+      "bio": "Strategist at BUNGEA°. André has led positioning for 40+ brands, from seed-stage startups to listed banks.",
+      "image": {
+        "url": "/cms/v3_team_andre_costa_c0bc2acfec.webp",
+        "alternativeText": "André Costa",
+        "caption": "",
+        "width": 450,
+        "height": 600
+      }
+    }
+  },
+  {
+    "documentId": "m3ox013sy6dc27ukgdkbk3yz",
+    "title": "Beyond minimalism: what comes next for the web.",
+    "slug": "beyond-minimalism",
+    "category": "Trends",
+    "publishedDate": "2026-08-12",
+    "readTime": "4 min read",
+    "excerpt": "After a decade of stark white space, texture and personality are back.",
+    "featured": false,
+    "body": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "After a decade of stark white space, texture and personality are back."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "Why the pendulum swung"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Minimal interfaces made the web fast and legible, but they also made brands look alike. People now notice sameness quickly."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "What to do instead"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Keep the clarity, add a point of view: tactile imagery, confident type, motion with a purpose. Restraint is still a tool, just not the only one."
+          }
+        ]
+      }
+    ],
+    "seoTitle": "Beyond Minimalism",
+    "metaDescription": "After a decade of stark white space, texture and personality are back. What comes next for web design beyond minimalism, and how brands can use it with care.",
+    "createdAt": "2026-12-18T15:04:11.058Z",
+    "coverImage": {
+      "url": "/cms/jr_beyond_minimalism_5bdb554427.webp",
+      "alternativeText": "Colourful glossy sculpture on a windowsill",
+      "caption": "",
+      "width": 800,
+      "height": 600
+    },
+    "ogImage": {
+      "url": "/cms/og_beyond_minimalism_ca5a67409f.jpeg",
+      "alternativeText": "Beyond Minimalism",
+      "caption": "",
+      "width": 1200,
+      "height": 630
+    },
+    "author": {
+      "documentId": "xcfc4xscnif36y6u401yhsdh",
+      "name": "André Costa",
+      "role": "Strategist, BUNGEA°",
+      "bio": "Strategist at BUNGEA°. André has led positioning for 40+ brands, from seed-stage startups to listed banks.",
+      "image": {
+        "url": "/cms/v3_team_andre_costa_c0bc2acfec.webp",
+        "alternativeText": "André Costa",
+        "caption": "",
+        "width": 450,
+        "height": 600
+      }
+    }
+  },
+  {
+    "documentId": "l35d1axtg0qoqp9dhwkyrtn7",
+    "title": "Why we run Friday critiques open to clients.",
+    "slug": "friday-critiques-open-to-clients",
+    "category": "Studio",
+    "publishedDate": "2026-07-27",
+    "readTime": "4 min read",
+    "excerpt": "Inviting clients into the messy middle made our work better — and faster.",
+    "featured": false,
+    "body": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Inviting clients into the messy middle made our work better — and faster."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "Show the work early"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Every Friday the studio pins up work in progress and clients are welcome to join. Rough work invites honest feedback, and honest feedback saves rounds."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "Set the ground rules"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "We critique the work against the brief, never the person. Clients learn how decisions get made and trust the result more."
+          }
+        ]
+      }
+    ],
+    "seoTitle": "Friday Critiques",
+    "metaDescription": "Why we run Friday design critiques open to clients: inviting them into the messy middle of the work made our projects better, faster and far less political.",
+    "createdAt": "2026-12-18T15:04:11.476Z",
+    "coverImage": {
+      "url": "/cms/jr_friday_critiques_b08a3ef56d.webp",
+      "alternativeText": "Three designers reviewing colour and material samples on a long table",
+      "caption": "",
+      "width": 800,
+      "height": 600
+    },
+    "ogImage": {
+      "url": "/cms/og_friday_critiques_open_to_clients_f67f0e6dd5.jpeg",
+      "alternativeText": "Friday Critiques",
+      "caption": "",
+      "width": 1200,
+      "height": 630
+    },
+    "author": {
+      "documentId": "xcfc4xscnif36y6u401yhsdh",
+      "name": "André Costa",
+      "role": "Strategist, BUNGEA°",
+      "bio": "Strategist at BUNGEA°. André has led positioning for 40+ brands, from seed-stage startups to listed banks.",
+      "image": {
+        "url": "/cms/v3_team_andre_costa_c0bc2acfec.webp",
+        "alternativeText": "André Costa",
+        "caption": "",
+        "width": 450,
+        "height": 600
+      }
+    }
+  },
+  {
+    "documentId": "l21tkmd3r4avxvlbv634ysxn",
+    "title": "Naming a company in 10 days without losing your mind.",
+    "slug": "naming-a-company-in-10-days",
+    "category": "Strategy",
+    "publishedDate": "2026-07-09",
+    "readTime": "5 min read",
+    "excerpt": "Our sprint method for names that clear trademark and survive the group chat.",
+    "featured": false,
+    "body": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Our sprint method for names that clear trademark and survive the group chat."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "Days one to four: explore"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "We write wide and fast, then cluster the ideas by tone. Nothing is judged until the whole board is full."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "Days five to ten: test"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Shortlisted names go through trademark checks, domain searches and a say-it-out-loud test with people who have never heard of the company."
+          }
+        ]
+      }
+    ],
+    "seoTitle": "Naming in 10 Days",
+    "metaDescription": "Our ten-day naming sprint for companies: how we find names that clear trademark checks, read well out loud and survive the group chat without losing our minds.",
+    "createdAt": "2026-12-18T15:04:11.888Z",
+    "coverImage": {
+      "url": "/cms/jr_naming_10_days_ecbe885223.webp",
+      "alternativeText": "Hanging posters of serif alphabet specimens in a studio",
+      "caption": "",
+      "width": 800,
+      "height": 600
+    },
+    "ogImage": {
+      "url": "/cms/og_naming_a_company_in_10_days_08d6ec73de.jpeg",
+      "alternativeText": "Naming in 10 Days",
+      "caption": "",
+      "width": 1200,
+      "height": 630
+    },
+    "author": {
+      "documentId": "xcfc4xscnif36y6u401yhsdh",
+      "name": "André Costa",
+      "role": "Strategist, BUNGEA°",
+      "bio": "Strategist at BUNGEA°. André has led positioning for 40+ brands, from seed-stage startups to listed banks.",
+      "image": {
+        "url": "/cms/v3_team_andre_costa_c0bc2acfec.webp",
+        "alternativeText": "André Costa",
+        "caption": "",
+        "width": 450,
+        "height": 600
+      }
+    }
+  },
+  {
+    "documentId": "gc8xtak6cvr2k8eu69qpwgzc",
+    "title": "The one-page brief that saves every project.",
+    "slug": "the-one-page-brief",
+    "category": "Process",
+    "publishedDate": "2026-06-21",
+    "readTime": "3 min read",
+    "excerpt": "Strategy before pixels, on a single page anyone can read in two minutes.",
+    "featured": false,
+    "body": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Strategy before pixels, on a single page anyone can read in two minutes."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "What goes on the page"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "The audience, the problem, the single message, three proof points and what success looks like. If it doesn’t fit, we don’t understand it yet."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "How we use it"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "The brief is signed off before design begins and pinned above every desk. When a debate starts, we go back to the page."
+          }
+        ]
+      }
+    ],
+    "seoTitle": "The One-Page Brief",
+    "metaDescription": "Strategy before pixels: the one-page brief we write before every project, on a single page anyone can read in two minutes, and why it saves every project.",
+    "createdAt": "2026-12-18T15:04:12.307Z",
+    "coverImage": {
+      "url": "/cms/jr_one_page_brief_f68d19845a.webp",
+      "alternativeText": "Modern workspace with monitors",
+      "caption": "",
+      "width": 800,
+      "height": 600
+    },
+    "ogImage": {
+      "url": "/cms/og_the_one_page_brief_72e080083e.jpeg",
+      "alternativeText": "The One-Page Brief",
+      "caption": "",
+      "width": 1200,
+      "height": 630
+    },
+    "author": {
+      "documentId": "xcfc4xscnif36y6u401yhsdh",
+      "name": "André Costa",
+      "role": "Strategist, BUNGEA°",
+      "bio": "Strategist at BUNGEA°. André has led positioning for 40+ brands, from seed-stage startups to listed banks.",
+      "image": {
+        "url": "/cms/v3_team_andre_costa_c0bc2acfec.webp",
+        "alternativeText": "André Costa",
+        "caption": "",
+        "width": 450,
+        "height": 600
+      }
+    }
+  },
+  {
+    "documentId": "jtiflise0ivtee5x3l9131th",
+    "title": "Motion as identity: brands that move.",
+    "slug": "motion-as-identity",
+    "category": "Trends",
+    "publishedDate": "2026-06-02",
+    "readTime": "4 min read",
+    "excerpt": "Why your logo now needs a personality in time, not just in space.",
+    "featured": false,
+    "body": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Why your logo now needs a personality in time, not just in space."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "Brands live on screens"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Most first impressions now happen in a feed, where things move. A static mark is only half an identity."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "Define the rules"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "We write motion principles the same way we write type rules: speed, easing, rhythm and what never moves. Then every team can animate on brand."
+          }
+        ]
+      }
+    ],
+    "seoTitle": "Motion as Identity",
+    "metaDescription": "Why your logo now needs a personality in time, not just in space: how motion becomes part of brand identity, with principles for building brands that move.",
+    "createdAt": "2026-12-18T15:04:12.791Z",
+    "coverImage": {
+      "url": "/cms/jr_motion_identity_0606dcd7ce.webp",
+      "alternativeText": "Light trails and binary digits streaking along a night road",
+      "caption": "",
+      "width": 800,
+      "height": 600
+    },
+    "ogImage": {
+      "url": "/cms/og_motion_as_identity_d6a94c05c6.jpeg",
+      "alternativeText": "Motion as Identity",
+      "caption": "",
+      "width": 1200,
+      "height": 630
+    },
+    "author": {
+      "documentId": "xcfc4xscnif36y6u401yhsdh",
+      "name": "André Costa",
+      "role": "Strategist, BUNGEA°",
+      "bio": "Strategist at BUNGEA°. André has led positioning for 40+ brands, from seed-stage startups to listed banks.",
+      "image": {
+        "url": "/cms/v3_team_andre_costa_c0bc2acfec.webp",
+        "alternativeText": "André Costa",
+        "caption": "",
+        "width": 450,
+        "height": 600
+      }
+    }
+  }
+]

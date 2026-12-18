@@ -1,0 +1,16 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CtaBand from '../components/CtaBand.astro';
+import PageHero from '../components/sections/careers/PageHero.astro';
+import WhyPeopleStay from '../components/sections/careers/WhyPeopleStay.astro';
+import OpenRoles from '../components/sections/careers/OpenRoles.astro';
+import HowHire from '../components/sections/careers/HowHire.astro';
+---
+
+<BaseLayout title="Careers" description="Join Bungea: open roles for brand designers, product designers and creative developers in New York, Toronto and remote across the US and Canada. Apply today." mainId="main">
+  <PageHero />
+  <WhyPeopleStay />
+  <OpenRoles />
+  <HowHire />
+  <CtaBand primary={{"href": "mailto:jobs@example.com", "text": "Email jobs@example.com"}} secondary={{"href": "/about-v1", "text": "Meet the studio"}}>Don’t see your role? <span class="text-color-muted">Send us work you’re proud of.</span></CtaBand>
+</BaseLayout>

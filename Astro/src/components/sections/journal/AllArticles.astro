@@ -1,0 +1,38 @@
+---
+/**
+ * Journal: every post except the featured one, with the category filter.
+ * There is one list per filter chip (All, Strategy, Process, Trends, Studio); the interaction
+ * runtime shows the list of the clicked chip, matched through their `data-wf-target` ids.
+ */
+import JournalCard from '../../cms/JournalCard.astro';
+import DynEmpty from '../../cms/DynEmpty.astro';
+import { BLOG_CATEGORIES, getJournal } from '../../../lib/strapi';
+
+const { others } = await getJournal();
+const CHIP_TARGETS = ['[[["6afd81d9add09ab4e29f735b","b7231b39-495c-45f7-65bb-ee54358f25b7"],[]]]', '[[["6afd81d9add09ab4e29f735b","b7231b39-495c-45f7-65bb-ee54358f25b9"],[]]]', '[[["6afd81d9add09ab4e29f735b","b7231b39-495c-45f7-65bb-ee54358f25bb"],[]]]', '[[["6afd81d9add09ab4e29f735b","b7231b39-495c-45f7-65bb-ee54358f25bd"],[]]]', '[[["6afd81d9add09ab4e29f735b","b7231b39-495c-45f7-65bb-ee54358f25bf"],[]]]'];
+const LIST_TARGETS = ['[[["6afd81d9add09ab4e29f735b","8b9fd6ff-90ad-6d9a-ca11-95d09897e137"],[]]]', '[[["6afd81d9add09ab4e29f735b","4e21997c-c3ee-1f26-cb78-1012cfa90a73"],[]]]', '[[["6afd81d9add09ab4e29f735b","089e94fd-5ee9-e021-b38f-f6c3b3195a70"],[]]]', '[[["6afd81d9add09ab4e29f735b","68c50c79-ebe3-e0a2-8ccc-0be7886f9bcc"],[]]]', '[[["6afd81d9add09ab4e29f735b","6e026f9d-4821-5404-6ef1-b2585634b04e"],[]]]'];
+const filters = [{ label: 'All', posts: others }, ...BLOG_CATEGORIES.map((category) => ({ label: category, posts: others.filter((post) => post.category === category) }))];
+---
+
+<section aria-label="All articles" class="section-padding journal-all">
+<div class="container-main journal-all-container">
+<div class="journal-filter-bar">
+<div aria-label="Filter articles" class="journal-chips" role="group">
+{filters.map((filter, i) => (
+<a aria-pressed={i === 0 ? 'true' : 'false'} class={i === 0 ? 'journal-chip is-active w-button' : 'journal-chip w-button'} data-wf-target={CHIP_TARGETS[i]} href="#" role="button" tabindex="0" type="button">{filter.label}</a>
+))}
+</div>
+</div>
+<div class="journal-lists">
+{filters.map((filter, i) => (
+<div class={i === 0 ? 'journal-list w-dyn-list' : 'journal-list is-hidden w-dyn-list'} data-wf-target={LIST_TARGETS[i]}>
+{filter.posts.length ? (
+<div class="journal-grid w-dyn-items" role="list">
+{filter.posts.map((post) => <JournalCard post={post} />)}
+</div>
+) : <DynEmpty />}
+</div>
+))}
+</div>
+</div>
+</section>

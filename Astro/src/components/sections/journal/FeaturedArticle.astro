@@ -1,0 +1,36 @@
+---
+/** Journal: the featured essay (the newest post with "featured" on). */
+import DynEmpty from '../../cms/DynEmpty.astro';
+import { blogUrl, formatDate, getJournal } from '../../../lib/strapi';
+
+const { featured } = await getJournal();
+const href = featured ? blogUrl(featured) : '#';
+---
+
+<section aria-label="Featured article" class="journal-feature">
+<div class="container-main journal-feature-container">
+<div class="journal-list w-dyn-list">
+{featured ? (
+<div class="w-dyn-items" role="list">
+<div class="w-dyn-item" role="listitem">
+<div class="journal-feat">
+<a class="journal-feat-media w-inline-block" href={href}><img alt={featured.coverImage?.alternativeText ?? ''} class="journal-feat-image" loading="lazy" src={featured.coverImage?.url}/></a>
+<div class="journal-feat-copy">
+<div class="journal-meta">
+<p class="journal-meta-text">{featured.category}</p>
+<p class="journal-meta-text">/</p>
+<p class="journal-meta-text">{formatDate(featured.publishedDate)}</p>
+<p class="journal-meta-text">/</p>
+<p class="journal-meta-text">{featured.readTime}</p>
+</div>
+<h2 class="journal-feat-title">{featured.title}</h2>
+<p class="journal-feat-excerpt">{featured.excerpt}</p>
+<a class="journal-feat-more" href={href}>Read essay</a>
+</div>
+</div>
+</div>
+</div>
+) : <DynEmpty />}
+</div>
+</div>
+</section>

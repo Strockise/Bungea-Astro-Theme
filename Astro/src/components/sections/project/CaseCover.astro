@@ -1,0 +1,17 @@
+---
+import type { Project } from '../../../lib/strapi';
+
+interface Props {
+  project: Project;
+}
+const { project } = Astro.props;
+const image = project.bannerImage ?? project.coverImage;
+---
+
+{image && (
+<section class="case-cover">
+<div class="container-main">
+<div class="case-cover-img"><img alt={project.name} class="case-cover-image" src={image.url}/></div>
+</div>
+</section>
+)}

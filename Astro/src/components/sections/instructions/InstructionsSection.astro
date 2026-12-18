@@ -1,0 +1,111 @@
+---
+/** How to customise the theme. Each block renders as a numbered section of the page. */
+interface Block {
+  id: string;
+  title: string;
+  text?: string[];
+  items?: string[];
+  after?: string;
+}
+
+const blocks: Block[] = [
+  {
+    id: 'in-start',
+    title: 'Getting started',
+    text: ['Bungea is a static Astro site. Node.js 22 or newer is all you need to run it.'],
+    items: [
+      'Run npm install, then npm run dev to work on the site at http://localhost:4321.',
+      'Run npm run build to create the production site in dist/, and npm run preview to check it.',
+      'Every page lives in src/pages; its sections are components in src/components/sections/<page>.',
+    ],
+  },
+  {
+    id: 'in-fonts',
+    title: 'Fonts',
+    text: ['Bungea uses Geist from Google Fonts (open licence) for headings and body text. It is loaded in src/layouts/BaseLayout.astro and set through the font family variables at the top of src/styles/bungea.css.'],
+    items: [
+      'Change the family name in the WebFont.load call of the layout.',
+      'Point the font family variables in bungea.css to the new family.',
+      'Check line heights and letter spacing on the Style Guide page.',
+    ],
+  },
+  {
+    id: 'in-colours',
+    title: 'Colours',
+    text: ['Colours are CSS custom properties in two groups at the top of src/styles/bungea.css. The palette holds the raw families (Black, White, Gray, Accent, Cream and Red, in steps 100 to 900). The semantic group holds the names styles actually use: text, background, border and button colours.'],
+    items: [
+      'Change the brand accent by editing the accent steps of the palette; every alias that points to them follows.',
+      'To restyle one role, such as link colour, point its alias to another palette step.',
+      'Use the variables rather than typing hex values into new styles.',
+    ],
+  },
+  {
+    id: 'in-sizes',
+    title: 'Sizes, type and breakpoints',
+    text: ['Spacers, radius, container sizes and the type scale are variables too, redefined in the media queries of bungea.css for Desktop XL (1920 and up), Desktop LG (1440), Desktop SM (1280), the main 992 to 1279 range, Tablet, Mobile (L) and Mobile.'],
+    items: [
+      'Edit a value inside the media query of the breakpoint you want to change; the base value is the 992 to 1279 one.',
+      'Text sizes use REM and fluid clamp values, so type scales smoothly between breakpoints.',
+      'Use the heading-style-1 to 6 and text-size classes instead of creating new font sizes.',
+    ],
+  },
+  {
+    id: 'in-components',
+    title: 'Components',
+    text: ['Repeated UI is built once and reused: the header (Navbar.astro), the footer (Footer.astro), the text button with its hover roll (Button.astro), the closing call-to-action band (CtaBand.astro) and the CMS cards in src/components/cms.'],
+    items: [
+      'Edit the menu, mega menu and footer links in the arrays at the top of Navbar.astro and Footer.astro; the current page is marked automatically.',
+      'Use <Button href="/contact-v1" text="Start a project" /> for buttons; add variant="is-ghost" for the outlined style.',
+    ],
+  },
+  {
+    id: 'in-animations',
+    title: 'Animations',
+    text: ['Scroll reveals, the menu, sliders and the other motion run on GSAP with ScrollTrigger, SplitText and Observer, driven by the interaction runtime in public/js/site.js. Elements opt in through attributes such as page-load-1, Reveal-anim-1 to 6, section-title and text-scroll-reveal.'],
+    items: [
+      'Remove an attribute from an element to switch its animation off; add it to animate a new element the same way.',
+      'Start states live in src/styles/interactions.css, so elements never flash before they animate in.',
+      'Visitors who prefer reduced motion get the content without the motion.',
+    ],
+  },
+  {
+    id: 'in-code',
+    title: 'Smooth scroll and counters',
+    text: ['Two small scripts at the end of BaseLayout.astro add Lenis smooth scrolling and the number counters. Both run only when the visitor has not asked for reduced motion.'],
+    items: [
+      'Mark a number with data-counter="counter" (whole numbers) or data-counter="decimal" to count it up when it scrolls into view.',
+      'Change lerp in the Lenis options to make scrolling heavier or lighter, or delete that script to use native scrolling.',
+    ],
+  },
+  {
+    id: 'in-cms',
+    title: 'CMS content (Strapi)',
+    text: ['Blog posts (with their author) and projects come from Strapi. The Strapi project in the Strapi folder holds the content types, demo content and the MCP server.'],
+    items: [
+      'With STRAPI_URL set (in .env or on your host), every build reads the published entries from Strapi.',
+      'Without it, the site builds from the snapshot in src/data/cms; refresh it with npm run sync.',
+      'Featured posts lead the journal and the home page; projects follow their Sort Order on the Work page.',
+      'Add a Strapi webhook to your host’s deploy hook so publishing an entry rebuilds the site.',
+    ],
+  },
+  {
+    id: 'in-forms',
+    title: 'Forms',
+    text: ['Forms keep their success and error messages. src/scripts/forms.ts handles every form: give a form an action URL (Formspree, Basin, your own endpoint…) to post its fields there; without one, it shows the success message so you can preview the flow.'],
+  },
+  {
+    id: 'in-media',
+    title: 'Images and video',
+    text: ['Images live in public/images in WebP with responsive srcset sizes; background videos live in public/videos with a poster image. Replace a file with one of the same name and size ratio, or update the paths in the section component. Every image needs meaningful alt text unless it is decorative.'],
+  },
+  {
+    id: 'in-utility',
+    title: 'Utility pages and SEO',
+    text: ['Each page sets its title and description through BaseLayout; social images, canonical links, the sitemap and robots.txt are generated from SITE_URL (on Vercel, the production domain is used automatically). The 404 page is a regular Astro page, src/pages/404.astro.'],
+  },
+];
+
+const pad = (n: number) => String(n).padStart(2, '0');
+---
+
+<section class="instructions-section"><div class="container-main"><div class="instructions-wrap"><header class="instructions-head"><h1 class="heading-style-1">Instructions</h1><p class="instructions-lead">Everything you need to edit Bungea: setup, fonts, colours, sizes, components, animations, the CMS, forms, images and SEO.</p></header>{blocks.map((block, i) => (<section aria-labelledby={block.id} class="instructions-block"><div class="instructions-block-head"><div class="instructions-num">{pad(i + 1)}</div><h2 class="instructions-block-title" id={block.id}>{block.title}</h2></div><div class="instructions-body">{block.text?.map((text) => <p class="instructions-text">{text}</p>)}{block.items && <ul class="instructions-list" role="list">{block.items.map((item) => <li class="instructions-item">{item}</li>)}</ul>}{block.after && <p class="instructions-text">{block.after}</p>}</div></section>))}</div></div></section>

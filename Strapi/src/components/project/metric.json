@@ -1,0 +1,9 @@
+{
+  "collectionName": "components_project_metrics",
+  "info": { "displayName": "Metric", "icon": "chartBubble", "description": "Outcome figure, e.g. \"+64%\" / \"Wholesale orders\"." },
+  "options": {},
+  "attributes": {
+    "value": { "type": "string", "required": true, "maxLength": 20 },
+    "label": { "type": "string", "required": true, "maxLength": 60 }
+  }
+}

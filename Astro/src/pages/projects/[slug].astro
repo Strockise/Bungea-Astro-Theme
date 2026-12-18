@@ -1,0 +1,58 @@
+---
+/** Case study page, one per published Strapi project: /projects/<slug>. */
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CaseHero from '../../components/sections/project/CaseHero.astro';
+import CaseCover from '../../components/sections/project/CaseCover.astro';
+import CaseBlock from '../../components/sections/project/CaseBlock.astro';
+import CaseGallery from '../../components/sections/project/CaseGallery.astro';
+import CaseNext from '../../components/sections/project/CaseNext.astro';
+import { getProjects, type Project } from '../../lib/strapi';
+
+export async function getStaticPaths() {
+  const projects = await getProjects();
+  return projects.map((project) => ({ params: { slug: project.slug }, props: { project } }));
+}
+
+interface Props {
+  project: Project;
+}
+const { project } = Astro.props;
+const pad = (n: number) => String(n).padStart(2, '0');
+---
+
+<BaseLayout title={project.name} description={project.metaDescription ?? undefined} image={project.ogImage?.url ?? project.coverImage?.url} mainId="main">
+  <CaseHero project={project} />
+  <CaseCover project={project} />
+  <CaseBlock number="01" label="The challenge" heading={project.challengeHeading} body={project.challengeBody} />
+  <CaseBlock number="02" label="The approach" heading={project.approachHeading} body={project.approachBody}>
+    {project.deliverables?.length ? (
+<ul class="case-deliver" role="list">
+{project.deliverables.map((item, i) => (
+<li class="case-deliver-item"><span class="case-deliver-no">{pad(i + 1)}</span>
+<p class="case-deliver-text">{item.text}</p>
+</li>
+))}
+</ul>
+    ) : null}
+  </CaseBlock>
+  <CaseGallery project={project} />
+  <CaseBlock number="03" label="The outcome" heading={project.outcomeHeading} body={project.outcomeBody}>
+    {project.metrics?.length ? (
+<div class="case-metrics">
+{project.metrics.map((metric, i) => (
+<div class={i === 0 ? 'case-metric' : 'case-metric is-line'}>
+<p class="case-metric-value">{metric.value}</p>
+<p class="case-metric-label">{metric.label}</p>
+</div>
+))}
+</div>
+    ) : null}
+    {project.quote && (
+<div class="case-quote">
+<p class="case-quote-text">{project.quote}</p>
+<p class="case-quote-author">{project.quoteAuthor}</p>
+</div>
+    )}
+  </CaseBlock>
+  <CaseNext project={project} />
+</BaseLayout>

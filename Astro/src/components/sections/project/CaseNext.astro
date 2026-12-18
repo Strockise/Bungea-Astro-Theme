@@ -1,0 +1,23 @@
+---
+/** Link to the next case study (the project's "Next project" relation). */
+import { projectUrl, type Project } from '../../../lib/strapi';
+
+interface Props {
+  project: Project;
+}
+const { project } = Astro.props;
+const next = project.nextProject;
+---
+
+{next && (
+<section class="case-next">
+<div class="container-main">
+<div>
+<a class="case-next-link w-inline-block" href={projectUrl(next)}>
+<p class="case-next-label">{next.discipline}</p>
+<p class="case-next-word">{next.name}</p>
+</a>
+</div>
+</div>
+</section>
+)}

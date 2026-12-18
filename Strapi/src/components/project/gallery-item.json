@@ -1,0 +1,9 @@
+{
+  "collectionName": "components_project_gallery_items",
+  "info": { "displayName": "Gallery item", "icon": "picture", "description": "Case-study image with caption. Items 1-2 sit side by side, item 3 is full width (and so on)." },
+  "options": {},
+  "attributes": {
+    "image": { "type": "media", "multiple": false, "required": true, "allowedTypes": ["images"] },
+    "caption": { "type": "string", "maxLength": 160 }
+  }
+}

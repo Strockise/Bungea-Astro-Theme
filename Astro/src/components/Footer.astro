@@ -1,0 +1,109 @@
+---
+/**
+ * Site footer: page links, contact details, social links, newsletter form and wordmark.
+ * The newsletter form is handled by src/scripts/forms.ts (set an `action` URL to post it to
+ * your mailing service; without one it shows the success message).
+ */
+import { linkAttrs } from '../lib/current';
+
+const path = Astro.url.pathname;
+
+const columns = [
+  { name: 'home', heading: 'Home', links: [{ href: '/', label: 'Home V1' }, { href: '/home-v2', label: 'Home V2' }, { href: '/home-v3', label: 'Home V3' }] },
+  { name: 'about', heading: 'About', links: [{ href: '/about-v1', label: 'About V1' }, { href: '/about-v2', label: 'About V2' }, { href: '/about-v3', label: 'About V3' }] },
+  { name: 'contact', heading: 'Contact', links: [{ href: '/contact-v1', label: 'Contact V1' }, { href: '/contact-v2', label: 'Contact V2' }, { href: '/contact-v3', label: 'Contact V3' }] },
+  {
+    name: 'explore',
+    heading: 'Explore',
+    links: [
+      { href: '/work', label: 'Work' },
+      { href: '/projects/fieldnote', label: 'Case study' },
+      { href: '/services', label: 'Services' },
+      { href: '/pricing', label: 'Pricing' },
+      { href: '/journal', label: 'Journal' },
+      { href: '/blog/brand-at-scale', label: 'Article' },
+      { href: '/careers', label: 'Careers' },
+      { href: '/layouts', label: 'All layouts' },
+      { href: '/404', label: '404' },
+    ],
+  },
+];
+
+const social = [
+  { href: 'https://instagram.com', label: 'Instagram' },
+  { href: 'https://linkedin.com', label: 'LinkedIn' },
+  { href: 'https://behance.net', label: 'Behance' },
+  { href: 'https://x.com', label: 'X.COM' },
+];
+
+const legal = [
+  { href: '/style-guide', label: 'Style Guide' },
+  { href: '/changelog', label: 'Changelog' },
+  { href: '/licenses', label: 'Licenses' },
+];
+---
+
+<footer class="footer">
+<div class="container-main">
+<div class="footer-grid">
+<div class="footer-links">
+{columns.map((column) => (
+<div class={`footer-column is-${column.name}`}>
+<h2 class="footer-heading">{column.heading}</h2>
+<ul class="footer-list" role="list">
+{column.links.map((link) => (
+<li>
+<a {...linkAttrs(link.href, path, 'footer-link')}>{link.label}</a>
+</li>
+))}
+</ul>
+</div>
+))}
+<div class="footer-column is-info">
+<h2 class="footer-heading">Get in touch</h2>
+<ul class="footer-list" role="list">
+<li>
+<a class="footer-link" href="mailto:hello@example.com">Email: <span class="text-color-muted">hello@example.com</span></a>
+</li>
+<li>
+<div class="footer-text">New York: <span class="text-color-muted">214 Lafayette St, NY 10012</span></div>
+</li>
+<li>
+<div class="footer-text">Toronto: <span class="text-color-muted">388 King St W, ON M5V 1K2</span></div>
+</li>
+<li>
+<a class="footer-link" href="tel:+12125550148">Phone: <span class="text-color-muted">+1 (212) 555-0148</span></a>
+</li>
+</ul>
+</div>
+<div class="footer-column is-social">
+<h2 class="footer-heading">Social</h2>
+<ul class="footer-list" role="list">
+{social.map((link) => (
+<li>
+<a class="footer-link" href={link.href} target="_blank" rel="noopener">{link.label}</a>
+</li>
+))}
+</ul>
+</div>
+</div>
+<div class="footer-form-block w-form">
+<form data-name="Newsletter Form" id="newsletter-form" method="get" name="newsletter-form"><label class="footer-form-label" for="newsletter-email">Newsletter — one email a month</label><input aria-label="Email address" autocomplete="email" class="footer-form-input w-input" data-name="Email" id="newsletter-email" maxlength="256" name="email" placeholder="Your email address" required="" type="email" /><input class="button is-full w-button" data-wait="Subscribing..." type="submit" value="Subscribe" /></form>
+<div class="form-success-block w-form-done">
+<div>Subscribed — first issue lands next month.</div>
+</div>
+<div class="form-error-block w-form-fail">
+<div>That didn’t go through — check your email and try again.</div>
+</div>
+</div>
+</div>
+<div aria-hidden="true" class="footer-wordmark"><span>BUNGEA</span><span class="footer-wordmark-degree">°</span></div>
+<div class="footer-bottom">
+<div>© 2026 BUNGEA° Studio. Powered by <a class="footer-bottom-link" href="https://astro.build" target="_blank" rel="noopener">Astro</a>
+</div>
+<nav aria-label="Template pages" class="footer-legal">
+{legal.map((link) => <a {...linkAttrs(link.href, path, 'footer-bottom-link')}>{link.label}</a>)}
+</nav>
+</div>
+</div>
+</footer>

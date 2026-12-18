@@ -1,0 +1,21 @@
+{
+  "name": "bungea-astro-theme",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bungea: a design studio Astro theme with a Strapi CMS for blog posts and projects.",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "sync": "node --env-file-if-exists=.env scripts/sync-strapi.mjs",
+    "check:fingerprints": "node scripts/check-fingerprints.mjs dist",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "astro": "^7.5.2"
+  }
+}

@@ -1,0 +1,19 @@
+---
+/**
+ * Closing call-to-action band used at the bottom of the inner pages.
+ * The slot is the headline (use `text-color-accent` / `text-color-muted` spans for the two tones).
+ */
+import Button from './Button.astro';
+
+interface Link {
+  href: string;
+  text: string;
+}
+interface Props {
+  primary: Link;
+  secondary: Link;
+}
+const { primary, secondary } = Astro.props;
+---
+
+<section aria-label="Call to action" class="container-main"><div class="cta-band"><div class="cta-band-title-wrap" reveal-anim-1=""><p class="cta-band-title"><slot /></p></div><div class="cta-band-row" reveal-anim-2=""><Button href={primary.href} text={primary.text} /><Button href={secondary.href} text={secondary.text} variant="is-ghost" /></div></div></section>

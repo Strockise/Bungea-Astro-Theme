@@ -1,0 +1,74 @@
+---
+/** Home: the journal's featured essay and the five newest other posts (from Strapi). */
+import { blogUrl, formatDate, getJournal } from '../../../lib/strapi';
+
+const { featured, others } = await getJournal();
+const latest = others.slice(0, 5);
+---
+<section aria-labelledby="j-title" class="section_home-journal" id="journal">
+<div class="container-main">
+<div class="section-head" reveal-anim-1=""><span class="section-head-number">[10]</span>
+<h2 class="heading-style-6" id="j-title" section-title="">Journal</h2>
+<div class="section-head-end">
+<a class="more-link w-inline-block" data-wf-component-id="d5b0f28a-1884-4b3a-2e6f-e6c11e221cc2" data-wf-variant-state="base" href="/journal">
+<div class="more-link-text">All articles</div>
+<div class="more-link-icon w-embed"><svg aria-hidden="true" fill="none" height="100%" viewbox="0 0 12 12" width="100%">
+<path d="M1 11 11 1M11 1H3M11 1v8" stroke="currentColor" stroke-width="1.4"></path>
+</svg></div>
+<div class="more-link-line"></div>
+<div class="more-link-line-hover"></div>
+</a>
+</div>
+</div>
+<div class="home-journal-grid">
+<div class="home-journal-feat w-dyn-list" reveal-anim-1="">
+{featured ? (
+<div class="home-journal-feat-list w-dyn-items" role="list">
+<div class="home-journal-feat-link w-dyn-item" role="listitem">
+<a aria-label="home-journal-feat-img-wrap" class="home-journal-feat-img-wrap w-inline-block" href={blogUrl(featured)}><img alt={featured.coverImage?.alternativeText ?? ''} class="home-journal-feat-img" height="900" loading="lazy" src={featured.coverImage?.url} width="1600"/></a>
+<div class="home-journal-meta">
+<div>{featured.category}</div>
+<div>/</div>
+<div>{formatDate(featured.publishedDate)}</div>
+<div>/</div>
+<div>{featured.readTime}</div>
+</div>
+<a aria-label="home-journal-title-link" class="home-journal-title-link w-inline-block" href={blogUrl(featured)}>
+<h3 class="home-journal-feat-title">{featured.title}</h3>
+</a>
+</div>
+</div>
+) : (
+<div class="w-dyn-empty">
+<div>No items found.</div>
+</div>
+)}
+</div>
+<div class="w-dyn-list" reveal-anim-2="">
+{latest.length ? (
+<div class="home-journal-list w-dyn-items" role="list">
+{latest.map((post) => (
+<div class="home-journal-item-link w-dyn-item" role="listitem">
+<a aria-label="home-journal-thumb-wrap" class="home-journal-thumb-wrap w-inline-block" href={blogUrl(post)}><img alt={post.coverImage?.alternativeText ?? ''} class="home-journal-thumb" loading="lazy" src={post.coverImage?.url}/></a>
+<div>
+<div class="home-journal-meta is-list">
+<div>{post.category}</div>
+<div>/</div>
+<div>{formatDate(post.publishedDate)}</div>
+</div>
+<a aria-label="home-journal-title-link" class="home-journal-title-link w-inline-block" href={blogUrl(post)}>
+<h3 class="home-journal-item-title">{post.title}</h3>
+</a>
+</div>
+</div>
+))}
+</div>
+) : (
+<div class="w-dyn-empty">
+<div>No items found.</div>
+</div>
+)}
+</div>
+</div>
+</div>
+</section>

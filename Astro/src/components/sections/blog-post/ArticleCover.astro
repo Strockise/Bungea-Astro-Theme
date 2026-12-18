@@ -1,0 +1,14 @@
+---
+import type { BlogPost } from '../../../lib/strapi';
+
+interface Props {
+  post: BlogPost;
+}
+const { post } = Astro.props;
+---
+
+{post.coverImage && (
+<div class="container-main">
+<div class="article-cover"><img alt={post.coverImage.alternativeText ?? ''} class="article-cover-image" loading="lazy" src={post.coverImage.url}/></div>
+</div>
+)}

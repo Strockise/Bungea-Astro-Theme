@@ -1,0 +1,12 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CtaBand from '../components/CtaBand.astro';
+import PageHero from '../components/sections/licenses/PageHero.astro';
+import IsUtilityLog from '../components/sections/licenses/IsUtilityLog.astro';
+---
+
+<BaseLayout title="Licenses" description="All graphical assets in this Bungea template are licensed for personal and commercial use. See every font, image, video and library, and the licence each uses." mainId="main" noindex>
+  <PageHero />
+  <IsUtilityLog />
+  <CtaBand primary={{"href": "/contact-v1", "text": "Get in touch"}} secondary={{"href": "/changelog", "text": "Changelog"}}>Questions about <span class="text-color-muted">using</span> <span class="text-color-accent">the template</span>?</CtaBand>
+</BaseLayout>

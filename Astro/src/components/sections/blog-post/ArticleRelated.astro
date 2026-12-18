@@ -1,0 +1,26 @@
+---
+/** "Keep reading": the three newest posts other than the featured one and the current one. */
+import JournalCard from '../../cms/JournalCard.astro';
+import DynEmpty from '../../cms/DynEmpty.astro';
+import { getJournal, type BlogPost } from '../../../lib/strapi';
+
+interface Props {
+  post: BlogPost;
+}
+const { post } = Astro.props;
+const { others } = await getJournal();
+const related = others.filter((p) => p.slug !== post.slug).slice(0, 3);
+---
+
+<section class="article-related">
+<div class="container-main">
+<h2 class="article-related-title">Keep reading</h2>
+<div class="w-dyn-list">
+{related.length ? (
+<div class="journal-grid w-dyn-items" role="list">
+{related.map((p) => <JournalCard post={p} />)}
+</div>
+) : <DynEmpty />}
+</div>
+</div>
+</section>

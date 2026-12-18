@@ -1,0 +1,44 @@
+{
+  "kind": "collectionType",
+  "collectionName": "projects",
+  "info": {
+    "singularName": "project",
+    "pluralName": "projects",
+    "displayName": "Project",
+    "description": "Case studies. Listed on the Work page in \"sortOrder\"; each one links to its \"nextProject\"."
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": { "type": "string", "required": true, "maxLength": 120 },
+    "slug": { "type": "uid", "targetField": "name", "required": true },
+    "category": { "type": "enumeration", "enum": ["Brand", "Digital", "Product", "Campaign", "Development"], "required": true, "default": "Brand" },
+    "discipline": { "type": "string", "maxLength": 80 },
+    "year": { "type": "integer", "required": true },
+    "sortOrder": { "type": "integer", "default": 0 },
+    "client": { "type": "string", "maxLength": 120 },
+    "services": { "type": "string", "maxLength": 200 },
+    "team": { "type": "string", "maxLength": 80 },
+    "lead": { "type": "string", "maxLength": 200 },
+    "leadMuted": { "type": "string", "maxLength": 200 },
+    "coverImage": { "type": "media", "multiple": false, "required": true, "allowedTypes": ["images"] },
+    "heroImage": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "bannerImage": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "challengeHeading": { "type": "string", "maxLength": 200 },
+    "challengeBody": { "type": "blocks" },
+    "approachHeading": { "type": "string", "maxLength": 200 },
+    "approachBody": { "type": "blocks" },
+    "deliverables": { "type": "component", "repeatable": true, "component": "project.deliverable", "max": 12 },
+    "gallery": { "type": "component", "repeatable": true, "component": "project.gallery-item" },
+    "outcomeHeading": { "type": "string", "maxLength": 200 },
+    "outcomeBody": { "type": "blocks" },
+    "metrics": { "type": "component", "repeatable": true, "component": "project.metric", "max": 3 },
+    "quote": { "type": "text", "maxLength": 300 },
+    "quoteAuthor": { "type": "string", "maxLength": 120 },
+    "nextProject": { "type": "relation", "relation": "oneToOne", "target": "api::project.project" },
+    "metaDescription": { "type": "text", "maxLength": 300 },
+    "ogImage": { "type": "media", "multiple": false, "allowedTypes": ["images"] }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "collectionType",
+  "collectionName": "authors",
+  "info": {
+    "singularName": "author",
+    "pluralName": "authors",
+    "displayName": "Author",
+    "description": "Journal writers, shown in the byline and author card of each blog post."
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": { "type": "string", "required": true, "maxLength": 80 },
+    "role": { "type": "string", "maxLength": 120 },
+    "bio": { "type": "text", "maxLength": 400 },
+    "image": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "blogPosts": { "type": "relation", "relation": "oneToMany", "target": "api::blog-post.blog-post", "mappedBy": "author" }
+  }
+}

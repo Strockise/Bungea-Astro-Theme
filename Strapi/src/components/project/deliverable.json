@@ -1,0 +1,8 @@
+{
+  "collectionName": "components_project_deliverables",
+  "info": { "displayName": "Deliverable", "icon": "check", "description": "One line of the numbered deliverables list." },
+  "options": {},
+  "attributes": {
+    "text": { "type": "string", "required": true, "maxLength": 120 }
+  }
+}

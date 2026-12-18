@@ -1,0 +1,1364 @@
+{
+  "authors": [
+    {
+      "name": "André Costa",
+      "role": "Strategist, BUNGEA°",
+      "bio": "Strategist at BUNGEA°. André has led positioning for 40+ brands, from seed-stage startups to listed banks.",
+      "image": "v3-team-andre-costa.webp",
+      "imageAlt": "André Costa"
+    }
+  ],
+  "blog-posts": [
+    {
+      "title": "The brand that gets you to $1M will hold you back at $100M.",
+      "slug": "brand-at-scale",
+      "category": "Strategy",
+      "publishedDate": "2026-09-18",
+      "readTime": "6 min read",
+      "excerpt": "How to build brand systems that flex as you grow — without starting over every funding round.",
+      "featured": true,
+      "seoTitle": "Brand at Scale",
+      "metaDescription": "The brand that gets you to $1M will hold you back at $100M. How to build brand systems that flex as you grow, without starting over every funding round.",
+      "coverImage": "jr-cover-brand-100m.webp",
+      "coverImageAlt": "Dark glass bottle on a stone plinth under low light",
+      "ogImage": "og-brand-at-scale.jpeg",
+      "author": "André Costa",
+      "body": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Most early-stage brands are built for one job: get the first hundred customers to trust a company that barely exists. That’s the right job. The problem is what happens next — when the same logo, palette and tone of voice have to carry a product line, a sales team, three markets and a board."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "1. Early brands are optimised for attention"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "At the start you need to be noticed. That usually means one strong move: a loud colour, a clever name, a mascot. It works — until you need to say five things at once and the one move can’t stretch."
+            }
+          ]
+        },
+        {
+          "type": "quote",
+          "children": [
+            {
+              "type": "text",
+              "text": "A brand system isn’t a logo with rules. It’s a set of decisions your team can make without you in the room."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "2. Design the system, not the snapshot"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "When we rebuilt Quanta Bank, we didn’t start with a new logo. We started with the questions their marketing team asked us every week, and designed answers into the system:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "A type scale that works on a billboard and a 320px banking app."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Colour roles (signal, surface, ink) instead of “primary” and “secondary”."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "A photography brief anyone can follow on a phone."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Motion rules so every product team animates the same way."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "image": {
+            "file": "jr-article-figure.webp",
+            "alternativeText": "Black-and-white modern architecture with long shadows",
+            "caption": "Quanta’s system borrowed its grid from the bank’s own headquarters."
+          },
+          "children": [
+            {
+              "type": "text",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "3. Leave room on purpose"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The best systems have deliberate gaps — places where a campaign, a partner or a new product can bring its own energy without breaking the whole. We call these “open slots”, and we design them as carefully as the fixed parts."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "4. Know when to rebuild"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "If your team is making one-off exceptions every week, your brand is telling you it’s outgrown itself. That’s not failure — it’s growth. Rebuild the system before the exceptions become the brand."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How designers and developers can actually ship together.",
+      "slug": "designers-and-developers-ship-together",
+      "category": "Process",
+      "publishedDate": "2026-08-30",
+      "readTime": "5 min read",
+      "excerpt": "The handoff is where good work goes to die. Here’s how we removed it.",
+      "featured": false,
+      "seoTitle": "Shipping Together",
+      "metaDescription": "The handoff is where good work goes to die. How our designers and developers ship together in one team, one file and one review, with no handoff in between.",
+      "coverImage": "jr-ship-together.webp",
+      "coverImageAlt": "Night studio desk with monitors and warm neon light",
+      "ogImage": "og-designers-and-developers-ship-together.jpeg",
+      "author": "André Costa",
+      "body": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The handoff is where good work goes to die. Here’s how we removed it."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "One team, one file"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We stopped treating design and development as two phases. Designers and developers now sit in the same review from the first sketch, so nothing arrives as a surprise."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Build in the open"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Every component is built in the browser as early as possible. If it can’t be built, we find out on day three, not week six."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Beyond minimalism: what comes next for the web.",
+      "slug": "beyond-minimalism",
+      "category": "Trends",
+      "publishedDate": "2026-08-12",
+      "readTime": "4 min read",
+      "excerpt": "After a decade of stark white space, texture and personality are back.",
+      "featured": false,
+      "seoTitle": "Beyond Minimalism",
+      "metaDescription": "After a decade of stark white space, texture and personality are back. What comes next for web design beyond minimalism, and how brands can use it with care.",
+      "coverImage": "jr-beyond-minimalism.webp",
+      "coverImageAlt": "Colourful glossy sculpture on a windowsill",
+      "ogImage": "og-beyond-minimalism.jpeg",
+      "author": "André Costa",
+      "body": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "After a decade of stark white space, texture and personality are back."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Why the pendulum swung"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Minimal interfaces made the web fast and legible, but they also made brands look alike. People now notice sameness quickly."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "What to do instead"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Keep the clarity, add a point of view: tactile imagery, confident type, motion with a purpose. Restraint is still a tool, just not the only one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Why we run Friday critiques open to clients.",
+      "slug": "friday-critiques-open-to-clients",
+      "category": "Studio",
+      "publishedDate": "2026-07-27",
+      "readTime": "4 min read",
+      "excerpt": "Inviting clients into the messy middle made our work better — and faster.",
+      "featured": false,
+      "seoTitle": "Friday Critiques",
+      "metaDescription": "Why we run Friday design critiques open to clients: inviting them into the messy middle of the work made our projects better, faster and far less political.",
+      "coverImage": "jr-friday-critiques.webp",
+      "coverImageAlt": "Three designers reviewing colour and material samples on a long table",
+      "ogImage": "og-friday-critiques-open-to-clients.jpeg",
+      "author": "André Costa",
+      "body": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Inviting clients into the messy middle made our work better — and faster."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Show the work early"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Every Friday the studio pins up work in progress and clients are welcome to join. Rough work invites honest feedback, and honest feedback saves rounds."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Set the ground rules"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We critique the work against the brief, never the person. Clients learn how decisions get made and trust the result more."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Naming a company in 10 days without losing your mind.",
+      "slug": "naming-a-company-in-10-days",
+      "category": "Strategy",
+      "publishedDate": "2026-07-09",
+      "readTime": "5 min read",
+      "excerpt": "Our sprint method for names that clear trademark and survive the group chat.",
+      "featured": false,
+      "seoTitle": "Naming in 10 Days",
+      "metaDescription": "Our ten-day naming sprint for companies: how we find names that clear trademark checks, read well out loud and survive the group chat without losing our minds.",
+      "coverImage": "jr-naming-10-days.webp",
+      "coverImageAlt": "Hanging posters of serif alphabet specimens in a studio",
+      "ogImage": "og-naming-a-company-in-10-days.jpeg",
+      "author": "André Costa",
+      "body": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Our sprint method for names that clear trademark and survive the group chat."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Days one to four: explore"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We write wide and fast, then cluster the ideas by tone. Nothing is judged until the whole board is full."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Days five to ten: test"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Shortlisted names go through trademark checks, domain searches and a say-it-out-loud test with people who have never heard of the company."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The one-page brief that saves every project.",
+      "slug": "the-one-page-brief",
+      "category": "Process",
+      "publishedDate": "2026-06-21",
+      "readTime": "3 min read",
+      "excerpt": "Strategy before pixels, on a single page anyone can read in two minutes.",
+      "featured": false,
+      "seoTitle": "The One-Page Brief",
+      "metaDescription": "Strategy before pixels: the one-page brief we write before every project, on a single page anyone can read in two minutes, and why it saves every project.",
+      "coverImage": "jr-one-page-brief.webp",
+      "coverImageAlt": "Modern workspace with monitors",
+      "ogImage": "og-the-one-page-brief.jpeg",
+      "author": "André Costa",
+      "body": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Strategy before pixels, on a single page anyone can read in two minutes."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "What goes on the page"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The audience, the problem, the single message, three proof points and what success looks like. If it doesn’t fit, we don’t understand it yet."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "How we use it"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The brief is signed off before design begins and pinned above every desk. When a debate starts, we go back to the page."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Motion as identity: brands that move.",
+      "slug": "motion-as-identity",
+      "category": "Trends",
+      "publishedDate": "2026-06-02",
+      "readTime": "4 min read",
+      "excerpt": "Why your logo now needs a personality in time, not just in space.",
+      "featured": false,
+      "seoTitle": "Motion as Identity",
+      "metaDescription": "Why your logo now needs a personality in time, not just in space: how motion becomes part of brand identity, with principles for building brands that move.",
+      "coverImage": "jr-motion-identity.webp",
+      "coverImageAlt": "Light trails and binary digits streaking along a night road",
+      "ogImage": "og-motion-as-identity.jpeg",
+      "author": "André Costa",
+      "body": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Why your logo now needs a personality in time, not just in space."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Brands live on screens"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Most first impressions now happen in a feed, where things move. A static mark is only half an identity."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Define the rules"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We write motion principles the same way we write type rules: speed, easing, rhythm and what never moves. Then every team can animate on brand."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Fieldnote",
+      "slug": "fieldnote",
+      "category": "Brand",
+      "discipline": "Brand Strategy & Identity",
+      "year": 2026,
+      "sortOrder": 1,
+      "client": "Fieldnote, Brooklyn",
+      "services": "Strategy · Identity · Packaging · Web",
+      "team": "6 people · 14 weeks",
+      "lead": "A field-journal brand for people who notice things — ",
+      "leadMuted": "built from naming to packaging in fourteen weeks.",
+      "challengeHeading": "Fieldnote made beautiful notebooks that looked like everyone else’s on the shelf.",
+      "approachHeading": "We built the brand around the act of noticing.",
+      "outcomeHeading": "A brand retailers ask for by name.",
+      "quote": "“BUNGEA gave us a brand that finally matches the product.”",
+      "quoteAuthor": "Claus Hansen — CEO, Fieldnote",
+      "metaDescription": "Fieldnote: brand strategy, identity, packaging and web for a Brooklyn field-journal brand for people who notice things. A Bungea case study, start to finish.",
+      "challengeBody": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Founded by two Brooklyn illustrators, Fieldnote had a loyal following and a product people loved — but a brand that disappeared next to bigger stationery names. Retail partners asked for a clearer story; the founders wanted to grow without losing the hand-made feel."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The brief: make Fieldnote recognisable from across a shop, in a square inch of Instagram, and on a 40-page wholesale catalogue — with one system."
+            }
+          ]
+        }
+      ],
+      "approachBody": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Every element frames something — a corner mark that crops photography, a grid borrowed from survey maps, and a wordmark with a single open counter, like a viewfinder. Colour comes from field guides: deep ink blue, moss, and a signal yellow used only for the details people miss."
+            }
+          ]
+        }
+      ],
+      "outcomeBody": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Fieldnote launched the new identity in March 2026 across 140 stockists. Within one quarter the company closed its Series A, and three investors mentioned the brand in their first call."
+            }
+          ]
+        }
+      ],
+      "coverImage": "work-cover-fieldnote.webp",
+      "heroImage": "case-fieldnote-hero.webp",
+      "bannerImage": "case-fieldnote-banner.webp",
+      "ogImage": "og-fieldnote.jpeg",
+      "gallery": [
+        {
+          "image": "work-cover-fieldnote.webp",
+          "caption": "Packaging — kraft pouch, ink-blue foil"
+        },
+        {
+          "image": "case-fieldnote-ink.webp",
+          "caption": "Product photography — Fieldnote ink"
+        },
+        {
+          "image": "case-fieldnote-site.webp",
+          "caption": "fieldnote.co — the new e-commerce site"
+        }
+      ],
+      "deliverables": [
+        {
+          "text": "Positioning & naming system"
+        },
+        {
+          "text": "Wordmark & viewfinder symbol"
+        },
+        {
+          "text": "Packaging for 18 SKUs"
+        },
+        {
+          "text": "E-commerce website"
+        },
+        {
+          "text": "Photography art direction"
+        },
+        {
+          "text": "Brand guidelines (84 pages)"
+        }
+      ],
+      "metrics": [
+        {
+          "value": "$12M",
+          "label": "Series A secured"
+        },
+        {
+          "value": "+64%",
+          "label": "Wholesale orders"
+        },
+        {
+          "value": "4.8x",
+          "label": "Social engagement"
+        }
+      ],
+      "nextProject": "arcadia-living"
+    },
+    {
+      "name": "Arcadia Living",
+      "slug": "arcadia-living",
+      "category": "Digital",
+      "discipline": "Web Design & E-commerce",
+      "year": 2025,
+      "sortOrder": 2,
+      "client": "Arcadia Living, Portland",
+      "services": "UX · Web design · E-commerce · Photography",
+      "team": "5 people · 12 weeks",
+      "lead": "A calmer way to shop for slow, handmade furniture — ",
+      "leadMuted": "designed and built in twelve weeks.",
+      "challengeHeading": "Furniture shoppers were overwhelmed by endless catalogues.",
+      "approachHeading": "We designed the store like a showroom walk.",
+      "outcomeHeading": "A store that sells like a showroom.",
+      "quote": "“Our website finally feels like walking into our workshop.”",
+      "quoteAuthor": "Marta Ellison — Founder, Arcadia Living",
+      "metaDescription": "Arcadia Living: a calmer e-commerce site for slow, handmade furniture from Portland, with new photos. A Bungea case study on challenge, approach and outcome.",
+      "challengeBody": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Arcadia builds slow, handmade furniture, but its old store looked like every fast-furniture catalogue. Customers scrolled past the story and left without buying."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The brief: a store that slows people down and sells the craft."
+            }
+          ]
+        }
+      ],
+      "approachBody": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Fewer products per page, larger photography, and a materials-first product page. Checkout stayed three steps long, while the content explains each piece's maker and wood."
+            }
+          ]
+        }
+      ],
+      "outcomeBody": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The new store launched in September 2025. Average order value rose within the first quarter and returns fell as customers understood what they were buying."
+            }
+          ]
+        }
+      ],
+      "coverImage": "work-cover-arcadia.webp",
+      "heroImage": "work-cover-arcadia.webp",
+      "bannerImage": "work-cover-arcadia.webp",
+      "ogImage": "og-arcadia-living.jpeg",
+      "gallery": [
+        {
+          "image": "work-cover-arcadia.webp",
+          "caption": "Showroom — oak, linen, daylight"
+        },
+        {
+          "image": "work-cover-verde.webp",
+          "caption": "Product page — materials first"
+        },
+        {
+          "image": "work-cover-arcadia.webp",
+          "caption": "arcadialiving.co — the new store"
+        }
+      ],
+      "deliverables": [
+        {
+          "text": "UX audit & research"
+        },
+        {
+          "text": "Information architecture"
+        },
+        {
+          "text": "Web design system"
+        },
+        {
+          "text": "Shopify build"
+        },
+        {
+          "text": "Product photography"
+        },
+        {
+          "text": "Launch email series"
+        }
+      ],
+      "metrics": [
+        {
+          "value": "+38%",
+          "label": "Average order value"
+        },
+        {
+          "value": "-22%",
+          "label": "Return rate"
+        },
+        {
+          "value": "2.1x",
+          "label": "Conversion rate"
+        }
+      ],
+      "nextProject": "northwind-travel"
+    },
+    {
+      "name": "Northwind Travel",
+      "slug": "northwind-travel",
+      "category": "Campaign",
+      "discipline": "Campaign & Art Direction",
+      "year": 2025,
+      "sortOrder": 3,
+      "client": "Northwind Travel, Copenhagen",
+      "services": "Campaign · Art direction · Photography · Film",
+      "team": "8 people · 10 weeks",
+      "lead": "“Go Further North” — a campaign shot across four coastlines — ",
+      "leadMuted": "from concept to launch in ten weeks.",
+      "challengeHeading": "Northwind needed a reason to be chosen over cheaper beaches.",
+      "approachHeading": "We shot the north the way travellers remember it.",
+      "outcomeHeading": "A season that sold out early.",
+      "quote": "“People stopped asking for discounts and started asking for dates.”",
+      "quoteAuthor": "Freya Lund — Head of Marketing, Northwind",
+      "metaDescription": "Northwind Travel: the Go Further North campaign, shot on four coastlines for a Copenhagen travel brand. A Bungea case study on challenge, approach and outcome.",
+      "challengeBody": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Northwind sells cold-water coastal trips in a market full of sunshine promises. Bookings were seasonal and price-led."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The brief: a campaign that makes the north the destination."
+            }
+          ]
+        }
+      ],
+      "approachBody": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Four coastlines, one crew, twelve days. Still, honest photography and a film cut to sound rather than voice-over, with a simple line: Go Further North."
+            }
+          ]
+        }
+      ],
+      "outcomeBody": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The campaign ran from March 2025. Northern routes sold out six weeks ahead of schedule and direct bookings overtook agency sales for the first time."
+            }
+          ]
+        }
+      ],
+      "coverImage": "work-cover-northwind.webp",
+      "heroImage": "work-cover-northwind.webp",
+      "bannerImage": "work-cover-northwind.webp",
+      "ogImage": "og-northwind-travel.jpeg",
+      "gallery": [
+        {
+          "image": "work-cover-northwind.webp",
+          "caption": "Campaign still — the first coastline"
+        },
+        {
+          "image": "work-cover-norte.webp",
+          "caption": "Campaign still — golden hour"
+        },
+        {
+          "image": "work-cover-northwind.webp",
+          "caption": "Out-of-home — the northern route"
+        }
+      ],
+      "deliverables": [
+        {
+          "text": "Campaign concept & line"
+        },
+        {
+          "text": "Art direction"
+        },
+        {
+          "text": "Photography (4 locations)"
+        },
+        {
+          "text": "60-second launch film"
+        },
+        {
+          "text": "Out-of-home & print"
+        },
+        {
+          "text": "Social toolkit"
+        }
+      ],
+      "metrics": [
+        {
+          "value": "6 wks",
+          "label": "Earlier sell-out"
+        },
+        {
+          "value": "+51%",
+          "label": "Direct bookings"
+        },
+        {
+          "value": "3.2M",
+          "label": "Campaign reach"
+        }
+      ],
+      "nextProject": "solace-records"
+    },
+    {
+      "name": "Solace Records",
+      "slug": "solace-records",
+      "category": "Brand",
+      "discipline": "Identity & Motion System",
+      "year": 2024,
+      "sortOrder": 4,
+      "client": "Solace Records, London",
+      "services": "Identity · Motion · Cover system · Web",
+      "team": "5 people · 12 weeks",
+      "lead": "A living identity that reacts to every release — ",
+      "leadMuted": "one system, every sleeve.",
+      "challengeHeading": "A label with a hundred releases and no shared look.",
+      "approachHeading": "We built an identity that listens.",
+      "outcomeHeading": "A label you can recognise in a thumbnail.",
+      "quote": "“Every sleeve is different and every one is unmistakably ours.”",
+      "quoteAuthor": "Jonas Reed — Label Director, Solace Records",
+      "metaDescription": "Solace Records: a living identity and motion system for a London label that reacts to every release. A Bungea case study on challenge, approach and outcome.",
+      "challengeBody": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Solace had grown release by release with a different designer each time. The catalogue was loved, but the label itself was invisible."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The brief: unify the label without flattening the artists."
+            }
+          ]
+        }
+      ],
+      "approachBody": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "A modular grid and a type system whose motion responds to each record's tempo and key. Every release gets its own variation of one underlying system."
+            }
+          ]
+        }
+      ],
+      "outcomeBody": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The system rolled out across 14 releases in its first year. Streaming saves went up and the label signed its first major distribution deal."
+            }
+          ]
+        }
+      ],
+      "coverImage": "work-cover-solace.webp",
+      "heroImage": "work-cover-solace.webp",
+      "bannerImage": "work-cover-solace.webp",
+      "ogImage": "og-solace-records.jpeg",
+      "gallery": [
+        {
+          "image": "work-cover-solace.webp",
+          "caption": "Sleeve system — one grid, many records"
+        },
+        {
+          "image": "work-cover-quanta.webp",
+          "caption": "Motion frame — release-day animation"
+        },
+        {
+          "image": "work-cover-solace.webp",
+          "caption": "solacerecords.fm — the label site"
+        }
+      ],
+      "deliverables": [
+        {
+          "text": "Brand identity"
+        },
+        {
+          "text": "Generative cover system"
+        },
+        {
+          "text": "Motion toolkit"
+        },
+        {
+          "text": "Label website"
+        },
+        {
+          "text": "Merch templates"
+        },
+        {
+          "text": "Brand guidelines"
+        }
+      ],
+      "metrics": [
+        {
+          "value": "14",
+          "label": "Releases on the system"
+        },
+        {
+          "value": "+47%",
+          "label": "Streaming saves"
+        },
+        {
+          "value": "1",
+          "label": "Distribution deal signed"
+        }
+      ],
+      "nextProject": "quanta-bank"
+    },
+    {
+      "name": "Quanta Bank",
+      "slug": "quanta-bank",
+      "category": "Product",
+      "discipline": "Product Design & Design System",
+      "year": 2024,
+      "sortOrder": 5,
+      "client": "Quanta Bank, New York",
+      "services": "Product design · Design system · Research",
+      "team": "7 people · 16 weeks",
+      "lead": "Banking for founders, rebuilt around one dashboard — ",
+      "leadMuted": "designed with fifty founders in sixteen weeks.",
+      "challengeHeading": "Founders were juggling five tools to see one number.",
+      "approachHeading": "We designed around the first five minutes of the day.",
+      "outcomeHeading": "An app founders open every morning.",
+      "quote": "“We finally have a bank that thinks like a founder.”",
+      "quoteAuthor": "Dev Patel — COO, Quanta Bank",
+      "metaDescription": "Quanta Bank: banking for founders, rebuilt around one dashboard with new product design and a design system. A Bungea case study covering approach and outcome.",
+      "challengeBody": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Quanta's founders-first banking had strong rates but a fragmented app. Customers exported spreadsheets to answer simple questions about cash and runway."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The brief: one dashboard that answers the founder's morning question."
+            }
+          ]
+        }
+      ],
+      "approachBody": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Fifty founder interviews led to a single dashboard: cash, runway, spend and approvals. A design system of 120 components keeps every squad aligned."
+            }
+          ]
+        }
+      ],
+      "outcomeBody": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The new dashboard shipped in May 2024. Weekly active use climbed and support tickets about reporting nearly disappeared."
+            }
+          ]
+        }
+      ],
+      "coverImage": "work-cover-quanta.webp",
+      "heroImage": "work-cover-quanta.webp",
+      "bannerImage": "work-cover-quanta.webp",
+      "ogImage": "og-quanta-bank.jpeg",
+      "gallery": [
+        {
+          "image": "work-cover-quanta.webp",
+          "caption": "Dashboard — cash, runway and spend in one view"
+        },
+        {
+          "image": "work-cover-solace.webp",
+          "caption": "Design system — 120 components"
+        },
+        {
+          "image": "work-cover-quanta.webp",
+          "caption": "Quanta web app — the full product"
+        }
+      ],
+      "deliverables": [
+        {
+          "text": "Founder research"
+        },
+        {
+          "text": "Product strategy"
+        },
+        {
+          "text": "Dashboard redesign"
+        },
+        {
+          "text": "Design system (120 components)"
+        },
+        {
+          "text": "Prototype testing"
+        },
+        {
+          "text": "Developer handoff"
+        }
+      ],
+      "metrics": [
+        {
+          "value": "+72%",
+          "label": "Weekly active users"
+        },
+        {
+          "value": "-61%",
+          "label": "Reporting tickets"
+        },
+        {
+          "value": "120",
+          "label": "System components"
+        }
+      ],
+      "nextProject": "verde-co"
+    },
+    {
+      "name": "Verde Co.",
+      "slug": "verde-co",
+      "category": "Brand",
+      "discipline": "Packaging & Social",
+      "year": 2023,
+      "sortOrder": 6,
+      "client": "Verde Co., Austin",
+      "services": "Packaging · Social · Photography",
+      "team": "4 people · 8 weeks",
+      "lead": "Apothecary packaging that sells itself on the shelf — ",
+      "leadMuted": "from sketch to shelf in eight weeks.",
+      "challengeHeading": "A good product hidden behind generic jars.",
+      "approachHeading": "We treated the shelf as the first screen.",
+      "outcomeHeading": "Packaging that sells itself.",
+      "quote": "“The shelf finally does the talking for us.”",
+      "quoteAuthor": "Ana Ruiz — Founder, Verde Co.",
+      "metaDescription": "Verde Co.: apothecary packaging and social content for an Austin brand that sells itself on the shelf. A Bungea case study on challenge, approach and outcome.",
+      "challengeBody": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Verde's herbal range outperformed its packaging. Stockists loved the products but shoppers walked past the shelf."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The brief: packaging that does the selling."
+            }
+          ]
+        }
+      ],
+      "approachBody": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Strong colour blocking, clear ingredient hierarchy and a label system flexible enough for twelve products. The same shapes became the social feed."
+            }
+          ]
+        }
+      ],
+      "outcomeBody": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The range relaunched in autumn 2023 in 60 stores. Sell-through improved immediately and two national retailers asked to stock it."
+            }
+          ]
+        }
+      ],
+      "coverImage": "work-cover-verde.webp",
+      "heroImage": "work-cover-verde.webp",
+      "bannerImage": "work-cover-verde.webp",
+      "ogImage": "og-verde-co.jpeg",
+      "gallery": [
+        {
+          "image": "work-cover-verde.webp",
+          "caption": "Packaging — the full range"
+        },
+        {
+          "image": "work-cover-fieldnote.webp",
+          "caption": "Label — hand-set type, matte stock"
+        },
+        {
+          "image": "work-cover-verde.webp",
+          "caption": "Social — shelf-first content"
+        }
+      ],
+      "deliverables": [
+        {
+          "text": "Packaging system"
+        },
+        {
+          "text": "Label design (12 SKUs)"
+        },
+        {
+          "text": "Photography"
+        },
+        {
+          "text": "Social templates"
+        },
+        {
+          "text": "Retail display"
+        },
+        {
+          "text": "Brand guidelines"
+        }
+      ],
+      "metrics": [
+        {
+          "value": "+55%",
+          "label": "Sell-through"
+        },
+        {
+          "value": "60",
+          "label": "Stores at launch"
+        },
+        {
+          "value": "2",
+          "label": "National retailers signed"
+        }
+      ],
+      "nextProject": "parallel"
+    },
+    {
+      "name": "Parallel",
+      "slug": "parallel",
+      "category": "Digital",
+      "discipline": "Launch Site & Developer Brand",
+      "year": 2026,
+      "sortOrder": 7,
+      "client": "Parallel, San Francisco",
+      "services": "Brand · Web design · Development",
+      "team": "6 people · 9 weeks",
+      "lead": "A launch page developers actually shared — ",
+      "leadMuted": "a brand and site in nine weeks.",
+      "challengeHeading": "A technical product that needed a human launch.",
+      "approachHeading": "We made the product the hero.",
+      "outcomeHeading": "A launch developers shared.",
+      "quote": "“The launch page did what our docs never could.”",
+      "quoteAuthor": "Ira Kowalski — CEO, Parallel",
+      "metaDescription": "Parallel: a launch site and developer brand for a San Francisco startup, built in nine weeks that developers actually shared. A Bungea case study, start to end.",
+      "challengeBody": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Parallel's infrastructure was ahead of the market but its story was buried in docs. Developers needed a reason to try it before they read the manual."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The brief: a launch they would share."
+            }
+          ]
+        }
+      ],
+      "approachBody": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "A live terminal on the first screen, sharp copy and a brand that borrows from the editor. Fast pages, no stock imagery and shareable moments throughout."
+            }
+          ]
+        }
+      ],
+      "outcomeBody": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The site launched in January 2026 and was shared widely by developers on launch day, bringing thousands of sign-ups in the first week."
+            }
+          ]
+        }
+      ],
+      "coverImage": "work-cover-parallel.webp",
+      "heroImage": "work-cover-parallel.webp",
+      "bannerImage": "work-cover-parallel.webp",
+      "ogImage": "og-parallel.jpeg",
+      "gallery": [
+        {
+          "image": "work-cover-parallel.webp",
+          "caption": "Brand — built for developers"
+        },
+        {
+          "image": "work-cover-norte.webp",
+          "caption": "Docs — code-first layout"
+        },
+        {
+          "image": "work-cover-parallel.webp",
+          "caption": "parallel.dev — the launch site"
+        }
+      ],
+      "deliverables": [
+        {
+          "text": "Naming & positioning"
+        },
+        {
+          "text": "Brand identity"
+        },
+        {
+          "text": "Launch site design"
+        },
+        {
+          "text": "Interactive terminal"
+        },
+        {
+          "text": "Documentation theme"
+        },
+        {
+          "text": "Launch toolkit"
+        }
+      ],
+      "metrics": [
+        {
+          "value": "12k",
+          "label": "Sign-ups in week one"
+        },
+        {
+          "value": "#1",
+          "label": "Trending on launch day"
+        },
+        {
+          "value": "0.9s",
+          "label": "Page load"
+        }
+      ],
+      "nextProject": "fieldnote"
+    }
+  ]
+}

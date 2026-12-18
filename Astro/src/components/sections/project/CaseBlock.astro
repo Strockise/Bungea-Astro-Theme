@@ -1,0 +1,25 @@
+---
+/** A numbered case-study chapter: label, heading, rich text, then any extra content (slot). */
+import { renderBlocks, type BlockNode } from '../../../lib/blocks';
+
+interface Props {
+  number: string;
+  label: string;
+  heading?: string | null;
+  body?: BlockNode[] | null;
+}
+const { number, label, heading, body } = Astro.props;
+---
+
+<section class="case-block">
+<div class="container-main">
+<div class="case-block-grid">
+<div class="case-label"><span>[{number}]</span><span class="case-label-name">{label}</span></div>
+<div>
+<h2 class="heading-style-3 case-heading">{heading}</h2>
+<div class="case-rich w-richtext" set:html={renderBlocks(body)}></div>
+<slot />
+</div>
+</div>
+</div>
+</section>

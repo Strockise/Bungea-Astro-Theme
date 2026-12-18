@@ -1,0 +1,576 @@
+---
+import Button from '../../Button.astro';
+---
+<div class="container-main">
+<div class="style-guide-layout" page-load-4="">
+<nav aria-label="Style guide sections" class="style-guide-index">
+<a class="style-guide-index-link" href="#colours"><span>Colours</span><span class="style-guide-index-number">01</span></a>
+<a class="style-guide-index-link" href="#type"><span>Typography</span><span class="style-guide-index-number">02</span></a>
+<a class="style-guide-index-link" href="#spacing"><span>Spacing</span><span class="style-guide-index-number">03</span></a>
+<a class="style-guide-index-link" href="#radii"><span>Radii</span><span class="style-guide-index-number">04</span></a>
+<a class="style-guide-index-link" href="#buttons"><span>Buttons</span><span class="style-guide-index-number">05</span></a>
+<a class="style-guide-index-link" href="#links"><span>Links</span><span class="style-guide-index-number">06</span></a>
+<a class="style-guide-index-link" href="#forms"><span>Forms &amp; chips</span><span class="style-guide-index-number">07</span></a>
+<a class="style-guide-index-link" href="#labels"><span>Labels &amp; tags</span><span class="style-guide-index-number">08</span></a>
+<a class="style-guide-index-link" href="#dividers"><span>Dividers</span><span class="style-guide-index-number">09</span></a>
+<a class="style-guide-index-link" href="#cards"><span>Cards</span><span class="style-guide-index-number">10</span></a>
+<a class="style-guide-index-link" href="#accordion"><span>Accordion</span><span class="style-guide-index-number">11</span></a>
+<a class="style-guide-index-link" href="#motion"><span>Motion</span><span class="style-guide-index-number">12</span></a>
+</nav>
+<div class="style-guide-main">
+<section class="section_style-guide-block" id="colours" reveal-2s="">
+<div class="section-head is-style-guide"><span class="section-head-number">[01]</span>
+<h2 class="heading-style-6">Colours</h2><span class="section-head-end">Hex values</span>
+</div>
+<p class="style-guide-intro">A black canvas, white type and one acid-yellow accent used sparingly — for the degree sign, active states and the occasional highlight. Values are the exact <span class="style-guide-code">:root</span> variables in <span class="style-guide-code">bungea.css</span>.</p>
+<div class="style-guide-sub"><span class="style-guide-strong">Neutrals</span><span>8 tokens</span></div>
+<div class="style-guide-swatches">
+<div class="style-guide-swatch">
+<div class="style-guide-swatch-chip is-black"></div>
+<div class="style-guide-swatch-body">
+<div class="style-guide-swatch-name">Black</div><span class="style-guide-code is-var">--black</span><span class="style-guide-swatch-hex">#000</span>
+</div>
+</div>
+<div class="style-guide-swatch">
+<div class="style-guide-swatch-chip is-surface-2"></div>
+<div class="style-guide-swatch-body">
+<div class="style-guide-swatch-name">Surface 2</div><span class="style-guide-code is-var">--surface-2</span><span class="style-guide-swatch-hex">#0d0d0d</span>
+</div>
+</div>
+<div class="style-guide-swatch">
+<div class="style-guide-swatch-chip is-surface"></div>
+<div class="style-guide-swatch-body">
+<div class="style-guide-swatch-name">Surface</div><span class="style-guide-code is-var">--surface</span><span class="style-guide-swatch-hex">#1a1a1a</span>
+</div>
+</div>
+<div class="style-guide-swatch">
+<div class="style-guide-swatch-chip is-grey-dark"></div>
+<div class="style-guide-swatch-body">
+<div class="style-guide-swatch-name">Grey dark</div><span class="style-guide-code is-var">--grey-dark</span><span class="style-guide-swatch-hex">#3f3f3f</span>
+</div>
+</div>
+<div class="style-guide-swatch">
+<div class="style-guide-swatch-chip is-line"></div>
+<div class="style-guide-swatch-body">
+<div class="style-guide-swatch-name">Line</div><span class="style-guide-code is-var">--line</span><span class="style-guide-swatch-hex">#626161</span>
+</div>
+</div>
+<div class="style-guide-swatch">
+<div class="style-guide-swatch-chip is-muted"></div>
+<div class="style-guide-swatch-body">
+<div class="style-guide-swatch-name">Muted</div><span class="style-guide-code is-var">--muted</span><span class="style-guide-swatch-hex">#a1a1a1</span>
+</div>
+</div>
+<div class="style-guide-swatch">
+<div class="style-guide-swatch-chip is-muted-2"></div>
+<div class="style-guide-swatch-body">
+<div class="style-guide-swatch-name">Muted 2</div><span class="style-guide-code is-var">--muted-2</span><span class="style-guide-swatch-hex">#aaa</span>
+</div>
+</div>
+<div class="style-guide-swatch">
+<div class="style-guide-swatch-chip is-white"></div>
+<div class="style-guide-swatch-body">
+<div class="style-guide-swatch-name">White</div><span class="style-guide-code is-var">--white</span><span class="style-guide-swatch-hex">#fff</span>
+</div>
+</div>
+</div>
+<div class="style-guide-sub"><span class="style-guide-strong">Accent &amp; light</span><span>3 tokens</span></div>
+<div class="style-guide-swatches is-three">
+<div class="style-guide-swatch is-accent">
+<div class="style-guide-swatch-chip is-accent"></div>
+<div class="style-guide-swatch-body">
+<div class="style-guide-swatch-name">Accent</div><span class="style-guide-code is-var">--accent</span><span class="style-guide-swatch-hex">#f5ed60</span>
+</div>
+</div>
+<div class="style-guide-swatch">
+<div class="style-guide-swatch-chip is-cream"></div>
+<div class="style-guide-swatch-body">
+<div class="style-guide-swatch-name">Cream</div><span class="style-guide-code is-var">--cream</span><span class="style-guide-swatch-hex">#f9f7ef</span>
+</div>
+</div>
+<div class="style-guide-swatch">
+<div class="style-guide-swatch-chip is-ink-muted"></div>
+<div class="style-guide-swatch-body">
+<div class="style-guide-swatch-name">Ink muted</div><span class="style-guide-code is-var">--ink-muted</span><span class="style-guide-swatch-hex">#545454</span>
+</div>
+</div>
+</div>
+<div class="style-guide-sub"><span class="style-guide-strong">White, alpha</span><span>3 tokens · shown on black</span></div>
+<div class="style-guide-swatches is-three">
+<div class="style-guide-swatch">
+<div class="style-guide-swatch-chip is-black">
+<div class="style-guide-swatch-tint is-white-80"></div>
+</div>
+<div class="style-guide-swatch-body">
+<div class="style-guide-swatch-name">White 80</div><span class="style-guide-code is-var">--white-80</span><span class="style-guide-swatch-hex">#ffffffcc</span>
+</div>
+</div>
+<div class="style-guide-swatch">
+<div class="style-guide-swatch-chip is-black">
+<div class="style-guide-swatch-tint is-white-60"></div>
+</div>
+<div class="style-guide-swatch-body">
+<div class="style-guide-swatch-name">White 60</div><span class="style-guide-code is-var">--white-60</span><span class="style-guide-swatch-hex">#ffffff99</span>
+</div>
+</div>
+<div class="style-guide-swatch">
+<div class="style-guide-swatch-chip is-black">
+<div class="style-guide-swatch-tint is-white-30"></div>
+</div>
+<div class="style-guide-swatch-body">
+<div class="style-guide-swatch-name">White 30</div><span class="style-guide-code is-var">--white-30</span><span class="style-guide-swatch-hex">#ffffff4d</span>
+</div>
+</div>
+</div>
+</section>
+<section class="section_style-guide-block" id="type" reveal-2s="">
+<div class="section-head is-style-guide"><span class="section-head-number">[02]</span>
+<h2 class="heading-style-6">Typography</h2><span class="section-head-end">Geist · 400 — 700</span>
+</div>
+<p class="style-guide-intro">One family does everything. Headings sit at 500–600 with tight negative tracking; body copy is 500 at <span class="style-guide-code">-.02em</span>. Each step below is a CSS variable that steps down at 991, 767 and 479px — the white value is what your screen is using right now.</p>
+<div class="style-guide-font">
+<div class="style-guide-cell is-font"><span class="style-guide-kicker">[ Typeface ]</span>
+<p class="style-guide-aa">Aa<span class="style-guide-degree">°</span></p>
+<div class="style-guide-type-meta"><span class="style-guide-strong">Geist</span><span class="style-guide-code">--font: "Geist", "BDO Grotesk", Arial, sans-serif</span></div>
+</div>
+<div class="style-guide-cell is-font">
+<div class="style-guide-weights">
+<div class="style-guide-weight"><span class="style-guide-weight-name is-normal">Regular</span><span class="style-guide-note-small">400</span></div>
+<div class="style-guide-weight"><span class="style-guide-weight-name is-medium">Medium</span><span class="style-guide-note-small">500 · body</span></div>
+<div class="style-guide-weight"><span class="style-guide-weight-name is-semibold">Semibold</span><span class="style-guide-note-small">600 · headings</span></div>
+<div class="style-guide-weight"><span class="style-guide-weight-name is-bold">Bold</span><span class="style-guide-note-small">700</span></div>
+</div>
+<p class="style-guide-glyphs">ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijklmnopqrstuvwxyz 0123456789 °&amp;@%→</p>
+</div>
+</div>
+<div class="style-guide-sub"><span class="style-guide-strong">Headings</span><span>Desktop · 991 · 767 · 479</span></div>
+<div class="style-guide-scale">
+<div class="style-guide-type-row">
+<div class="style-guide-type-meta"><span class="style-guide-strong">Display</span><span class="style-guide-code">.display</span></div>
+<p class="heading-style-display">Built, not decorated</p>
+<div class="style-guide-type-vals"><span class="style-guide-code is-var">--fs-display</span><span class="style-guide-type-live">100px</span><span>100 · 80 · 52 · 42 / lh .95 / 600</span></div>
+</div>
+<div class="style-guide-type-row">
+<div class="style-guide-type-meta"><span class="style-guide-strong">Big</span><span class="style-guide-code">.text-big</span></div>
+<p class="heading-style-big">Small on purpose</p>
+<div class="style-guide-type-vals"><span class="style-guide-code is-var">--fs-big</span><span class="style-guide-type-live">80px</span><span>80 · 60 · 40 · 28 / lh 1 / 500</span></div>
+</div>
+<div class="style-guide-type-row">
+<div class="style-guide-type-meta"><span class="style-guide-strong">Heading 1</span><span class="style-guide-code">h1, .h1</span></div>
+<p class="heading-style-1">Senior by default</p>
+<div class="style-guide-type-vals"><span class="style-guide-code is-var">--fs-h1</span><span class="style-guide-type-live">64px</span><span>64 · 64 · 44 · 32 / lh 1 / 600</span></div>
+</div>
+<div class="style-guide-type-row">
+<div class="style-guide-type-meta"><span class="style-guide-strong">Heading 2</span><span class="style-guide-code">h2, .h2</span></div>
+<p class="heading-style-2">Show, don’t deck</p>
+<div class="style-guide-type-vals"><span class="style-guide-code is-var">--fs-h2</span><span class="style-guide-type-live">56px</span><span>56 · 56 · 36 · 36 / lh 1.1 / 500</span></div>
+</div>
+<div class="style-guide-type-row">
+<div class="style-guide-type-meta"><span class="style-guide-strong">Heading 3</span><span class="style-guide-code">.h3</span></div>
+<p class="heading-style-3">Measure what matters</p>
+<div class="style-guide-type-vals"><span class="style-guide-code is-var">--fs-h3</span><span class="style-guide-type-live">40px</span><span>40 · 36 · 28 · 28 / lh 1.2 / 600</span></div>
+</div>
+<div class="style-guide-type-row">
+<div class="style-guide-type-meta"><span class="style-guide-strong">Heading 4</span><span class="style-guide-code">.h4</span></div>
+<p class="heading-style-4">Strategy before pixels</p>
+<div class="style-guide-type-vals"><span class="style-guide-code is-var">--fs-h4</span><span class="style-guide-type-live">32px</span><span>32 · 32 · 24 · 24 / lh 1.2 / 600</span></div>
+</div>
+<div class="style-guide-type-row">
+<div class="style-guide-type-meta"><span class="style-guide-strong">Heading 5</span><span class="style-guide-code">var only</span></div>
+<p class="heading-style-5">Design in sprints</p>
+<div class="style-guide-type-vals"><span class="style-guide-code is-var">--fs-h5</span><span class="style-guide-type-live">28px</span><span>28 · 28 · 20 · 20</span></div>
+</div>
+<div class="style-guide-type-row">
+<div class="style-guide-type-meta"><span class="style-guide-strong">Heading 6</span><span class="style-guide-code">.h6</span></div>
+<p class="heading-style-6">A week at BUNGEA°</p>
+<div class="style-guide-type-vals"><span class="style-guide-code is-var">--fs-h6</span><span class="style-guide-type-live">24px</span><span>24 · 24 · 18 · 18 / lh 1.3 / 500</span></div>
+</div>
+</div>
+<div class="style-guide-sub"><span class="style-guide-strong">Body &amp; UI</span><span>Desktop · 991 · 767 · 479</span></div>
+<div class="style-guide-scale">
+<div class="style-guide-type-row">
+<div class="style-guide-type-meta"><span class="style-guide-strong">Lead XXL</span><span class="style-guide-code">.lead</span></div>
+<p class="text-size-xxl">Twelve people, two cities, zero account managers.</p>
+<div class="style-guide-type-vals"><span class="style-guide-code is-var">--fs-xxl</span><span class="style-guide-type-live">22px</span><span>22 · 20 · 18 · 16</span></div>
+</div>
+<div class="style-guide-type-row">
+<div class="style-guide-type-meta"><span class="style-guide-strong">Text XL</span><span class="style-guide-code">.text-xl</span></div>
+<p class="text-size-xl">We share real work every Friday instead of slide decks.</p>
+<div class="style-guide-type-vals"><span class="style-guide-code is-var">--fs-xl</span><span class="style-guide-type-live">20px</span><span>20 · 20 · 20 · 18 / lh 1.6</span></div>
+</div>
+<div class="style-guide-type-row">
+<div class="style-guide-type-meta"><span class="style-guide-strong">Text L</span><span class="style-guide-code">.text-l</span></div>
+<p class="text-size-large">Long-form article copy and pricing details sit at this size.</p>
+<div class="style-guide-type-vals"><span class="style-guide-code is-var">--fs-l</span><span class="style-guide-type-live">17px</span><span>17 · 17 · 17 · 16</span></div>
+</div>
+<div class="style-guide-type-row">
+<div class="style-guide-type-meta"><span class="style-guide-strong">Body</span><span class="style-guide-code">body</span></div>
+<p class="text-size-regular">The default for paragraphs, navigation and buttons across the template.</p>
+<div class="style-guide-type-vals"><span class="style-guide-code is-var">--fs-m</span><span class="style-guide-type-live">15px</span><span>15 · 15 · 15 · 16 / lh 1.5 / 500</span></div>
+</div>
+<div class="style-guide-type-row">
+<div class="style-guide-type-meta"><span class="style-guide-strong">Small</span><span class="style-guide-code">.small</span></div>
+<p class="text-size-small">Captions, meta rows, breadcrumbs and form labels.</p>
+<div class="style-guide-type-vals"><span class="style-guide-code is-var">--fs-s</span><span class="style-guide-type-live">14px</span><span>14 at every size / 400</span></div>
+</div>
+<div class="style-guide-type-row">
+<div class="style-guide-type-meta"><span class="style-guide-strong">Extra small</span><span class="style-guide-code">.xs</span></div>
+<p class="text-size-xsmall">Legal lines, badges and helper text.</p>
+<div class="style-guide-type-vals"><span class="style-guide-code is-var">--fs-xs</span><span class="style-guide-type-live">12px</span><span>12 at every size</span></div>
+</div>
+</div>
+<div class="style-guide-sub"><span class="style-guide-strong">Fluid wordmarks</span><span>clamp(), no variable</span></div>
+<div class="style-guide-scale">
+<div class="style-guide-type-row">
+<div class="style-guide-type-meta"><span class="style-guide-strong">Page word</span><span class="style-guide-code">.p-word</span></div>
+<p class="style-guide-wordmark">WORK<span class="style-guide-degree">°</span></p>
+<div class="style-guide-type-vals"><span class="style-guide-code">clamp(72px, 19vw, 360px)</span><span>lh .8 / 600 / -.07em</span><span>Preview scaled down</span></div>
+</div>
+<div class="style-guide-type-row">
+<div class="style-guide-type-meta"><span class="style-guide-strong">Hero wordmark</span><span class="style-guide-code">.w1</span></div>
+<p class="style-guide-wordmark">BUNGEA</p>
+<div class="style-guide-type-vals"><span class="style-guide-code">clamp(84px, 22.5vw, 440px)</span><span>min(22.5vw, 35vh) ≥ 992px</span><span>Preview scaled down</span></div>
+</div>
+<div class="style-guide-type-row">
+<div class="style-guide-type-meta"><span class="style-guide-strong">Footer wordmark</span><span class="style-guide-code">.wordmark</span></div>
+<p class="style-guide-wordmark">BUNGEA<span class="style-guide-degree">°</span></p>
+<div class="style-guide-type-vals"><span class="style-guide-code">clamp(64px, 22vw, 420px)</span><span>lh .8 / 600 / -.07em</span><span>Preview scaled down</span></div>
+</div>
+</div>
+</section>
+<section class="section_style-guide-block" id="spacing" reveal-2s="">
+<div class="section-head is-style-guide"><span class="section-head-number">[03]</span>
+<h2 class="heading-style-6">Spacing</h2><span class="section-head-end">15 steps · 4 — 160px</span>
+</div>
+<p class="style-guide-intro">Section rhythm comes from <span class="style-guide-code">.section</span> (<span class="style-guide-code">padding-top: var(--sp-10xl)</span>). The larger steps compress on smaller screens; the side gutter <span class="style-guide-code">--gutter</span> is 16px, 20px at ≤767 and 16px again at ≤479.</p>
+<div class="style-guide-space">
+<div class="style-guide-space-row"><span class="style-guide-code is-var">--sp-2xs</span>
+<div class="style-guide-space-bar is-5xsm"></div><span class="style-guide-type-vals is-space"><span class="style-guide-type-live">4px</span></span>
+</div>
+<div class="style-guide-space-row"><span class="style-guide-code is-var">--sp-xs</span>
+<div class="style-guide-space-bar is-4xsm"></div><span class="style-guide-type-vals is-space"><span class="style-guide-type-live">8px</span></span>
+</div>
+<div class="style-guide-space-row"><span class="style-guide-code is-var">--sp-s</span>
+<div class="style-guide-space-bar is-3xsm"></div><span class="style-guide-type-vals is-space"><span class="style-guide-type-live">12px</span></span>
+</div>
+<div class="style-guide-space-row"><span class="style-guide-code is-var">--sp-m</span>
+<div class="style-guide-space-bar is-2xsm"></div><span class="style-guide-type-vals is-space"><span class="style-guide-type-live">16px</span></span>
+</div>
+<div class="style-guide-space-row"><span class="style-guide-code is-var">--sp-l</span>
+<div class="style-guide-space-bar is-xsm"></div><span class="style-guide-type-vals is-space"><span class="style-guide-type-live">20px</span></span>
+</div>
+<div class="style-guide-space-row"><span class="style-guide-code is-var">--sp-xl</span>
+<div class="style-guide-space-bar is-sm"></div><span class="style-guide-type-vals is-space"><span class="style-guide-type-live">24px</span></span>
+</div>
+<div class="style-guide-space-row"><span class="style-guide-code is-var">--sp-2xl</span>
+<div class="style-guide-space-bar is-main"></div><span class="style-guide-type-vals is-space"><span>32 · 28</span><span class="style-guide-type-live">32px</span></span>
+</div>
+<div class="style-guide-space-row"><span class="style-guide-code is-var">--sp-3xl</span>
+<div class="style-guide-space-bar is-large"></div><span class="style-guide-type-vals is-space"><span class="style-guide-type-live">36px</span></span>
+</div>
+<div class="style-guide-space-row"><span class="style-guide-code is-var">--sp-4xl</span>
+<div class="style-guide-space-bar is-xl"></div><span class="style-guide-type-vals is-space"><span>40 · 38 · 36 · 32</span><span class="style-guide-type-live">40px</span></span>
+</div>
+<div class="style-guide-space-row"><span class="style-guide-code is-var">--sp-5xl</span>
+<div class="style-guide-space-bar is-2xl"></div><span class="style-guide-type-vals is-space"><span class="style-guide-type-live">44px</span></span>
+</div>
+<div class="style-guide-space-row"><span class="style-guide-code is-var">--sp-6xl</span>
+<div class="style-guide-space-bar is-3xl"></div><span class="style-guide-type-vals is-space"><span>48 · 38 · 36 · 32</span><span class="style-guide-type-live">48px</span></span>
+</div>
+<div class="style-guide-space-row"><span class="style-guide-code is-var">--sp-7xl</span>
+<div class="style-guide-space-bar is-4xl"></div><span class="style-guide-type-vals is-space"><span class="style-guide-type-live">60px</span></span>
+</div>
+<div class="style-guide-space-row"><span class="style-guide-code is-var">--sp-8xl</span>
+<div class="style-guide-space-bar is-5xl"></div><span class="style-guide-type-vals is-space"><span>80 · 60 · 40 · 50</span><span class="style-guide-type-live">80px</span></span>
+</div>
+<div class="style-guide-space-row"><span class="style-guide-code is-var">--sp-9xl</span>
+<div class="style-guide-space-bar is-6xl"></div><span class="style-guide-type-vals is-space"><span>100 · 80 · 60 · 40</span><span class="style-guide-type-live">100px</span></span>
+</div>
+<div class="style-guide-space-row"><span class="style-guide-code is-var">--sp-10xl</span>
+<div class="style-guide-space-bar is-7xl"></div><span class="style-guide-type-vals is-space"><span>160 · 100 · 100 · 80</span><span class="style-guide-type-live">160px</span></span>
+</div>
+</div>
+</section>
+<section class="section_style-guide-block" id="radii" reveal-2s="">
+<div class="section-head is-style-guide"><span class="section-head-number">[04]</span>
+<h2 class="heading-style-6">Radii</h2><span class="section-head-end">Tight, never pill</span>
+</div>
+<p class="style-guide-intro">Corners stay small so the dashed lines and type do the talking. Buttons, chips and tags use 4px; cards, images and panels use 8px.</p>
+<div class="style-guide-radii">
+<div class="style-guide-cell is-radius">
+<div class="style-guide-radius-preview">
+<div class="style-guide-radius-corner is-sm"></div><span class="style-guide-radius-zoom">×5</span>
+</div>
+<div class="style-guide-type-meta"><span class="style-guide-strong">XXS · 4px</span><span class="style-guide-code is-var">--r-xxs</span><span>Buttons, chips, tags, inputs</span></div>
+</div>
+<div class="style-guide-cell is-radius">
+<div class="style-guide-radius-preview">
+<div class="style-guide-radius-corner is-main"></div><span class="style-guide-radius-zoom">×5</span>
+</div>
+<div class="style-guide-type-meta"><span class="style-guide-strong">XS · 8px</span><span class="style-guide-code is-var">--r-xs</span><span>Cards, images, panels, forms</span></div>
+</div>
+<div class="style-guide-cell is-radius">
+<div class="style-guide-radius-preview">
+<div class="style-guide-radius-corner is-none"></div><span class="style-guide-radius-zoom">×5</span>
+</div>
+<div class="style-guide-type-meta"><span class="style-guide-strong">None · 0</span><span class="style-guide-code">default</span><span>Rows, dividers, full-bleed media</span></div>
+</div>
+</div>
+</section>
+<section class="section_style-guide-block" id="buttons" reveal-2s="">
+<div class="section-head is-style-guide"><span class="section-head-number">[05]</span>
+<h2 class="heading-style-6">Buttons</h2><span class="section-head-end">.btn + modifiers</span>
+</div>
+<p class="style-guide-intro">One shape, three fills. The label sits inside <span class="style-guide-code">.btn-roll</span> (kept for markup compatibility). Hover is deliberately still — no lift, scale or label roll — and keyboard focus shows the dashed accent outline from <span class="style-guide-code">:focus-visible</span>.</p>
+<div class="style-guide-demo">
+<div class="style-guide-cell">
+<div class="style-guide-stage">
+<Button href="/contact-v1" text="Start a project" />
+</div>
+<div class="style-guide-type-meta"><span class="style-guide-strong">Primary</span><span class="style-guide-code">.btn</span><span>White fill, black label</span></div>
+</div>
+<div class="style-guide-cell">
+<div class="style-guide-stage">
+<Button href="/work" text="View work" variant="is-ghost" />
+</div>
+<div class="style-guide-type-meta"><span class="style-guide-strong">Ghost</span><span class="style-guide-code">.btn.ghost</span><span>Transparent, dashed border</span></div>
+</div>
+<div class="style-guide-cell">
+<div class="style-guide-stage">
+<Button href="/pricing" text="See pricing" variant="is-accent" />
+</div>
+<div class="style-guide-type-meta"><span class="style-guide-strong">Accent</span><span class="style-guide-code">.btn.accent</span><span>Use once per view, at most</span></div>
+</div>
+<div class="style-guide-cell is-light">
+<div class="style-guide-stage">
+<div class="style-guide-button-preview">Book a call</div>
+</div>
+<div class="style-guide-type-meta is-light"><span class="style-guide-strong is-dark">On light</span><span class="style-guide-code is-light">.inverse sections</span><span>Swap to black fill on cream</span></div>
+</div>
+<div class="style-guide-cell is-span-2">
+<div class="style-guide-stage is-block">
+<Button href="/contact-v1" text="Subscribe" variant="is-full" />
+</div>
+<div class="style-guide-type-meta"><span class="style-guide-strong">Full width</span><span class="style-guide-code">.btn.full</span><span>Forms and narrow columns · 8px 16px padding · 4px radius · .35s colour transition</span></div>
+</div>
+</div>
+</section>
+<section class="section_style-guide-block" id="links" reveal-2s="">
+<div class="section-head is-style-guide"><span class="section-head-number">[06]</span>
+<h2 class="heading-style-6">Links</h2><span class="section-head-end">Underline &amp; colour</span>
+</div>
+<div class="style-guide-demo">
+<div class="style-guide-cell">
+<div class="style-guide-stage">
+<a class="more-link w-inline-block" data-wf-component-id="d5b0f28a-1884-4b3a-2e6f-e6c11e221cc2" data-wf-variant-state="base" href="/work">
+<div class="more-link-text">All projects</div>
+<div class="more-link-icon w-embed"><svg aria-hidden="true" fill="none" height="100%" viewbox="0 0 12 12" width="100%">
+<path d="M1 11 11 1M11 1H3M11 1v8" stroke="currentColor" stroke-width="1.4"></path>
+</svg></div>
+<div class="more-link-line"></div>
+<div class="more-link-line-hover"></div>
+</a>
+</div>
+<div class="style-guide-type-meta"><span class="style-guide-strong">More link</span><span class="style-guide-code">.more</span><span>Hover: the underline retracts</span></div>
+</div>
+<div class="style-guide-cell">
+<div class="style-guide-stage">
+<a class="nav-link" href="/work">Work</a>
+<div class="nav-separator"></div>
+<a class="nav-link" href="/about-v1">Studio</a>
+</div>
+<div class="style-guide-type-meta"><span class="style-guide-strong">Nav link</span><span class="style-guide-code">.nav-links a</span><span>Hover and current page: accent</span></div>
+</div>
+<div class="style-guide-cell">
+<div class="style-guide-stage">
+<a class="footer-link" href="/journal">Journal</a>
+</div>
+<div class="style-guide-type-meta"><span class="style-guide-strong">Footer link</span><span class="style-guide-code">.footer-col a</span><span>No underline · hover: accent</span></div>
+</div>
+</div>
+</section>
+<section class="section_style-guide-block" id="forms" reveal-2s="">
+<div class="section-head is-style-guide"><span class="section-head-number">[07]</span>
+<h2 class="heading-style-6">Forms &amp; chips</h2><span class="section-head-end">.field · .chipbtn</span>
+</div>
+<p class="style-guide-intro">Inputs are bare: a dashed bottom border that turns accent on focus and red when invalid. Chips toggle with <span class="style-guide-code">aria-pressed</span> — try them.</p>
+<div class="style-guide-form-block w-form">
+<form class="style-guide-form" data-name="Style Guide Form" id="style-guide-form" method="get" name="Style-Guide-Form">
+<div class="style-guide-form-field"><label class="style-guide-form-label" for="name">Your name <span class="style-guide-form-required">*</span></label><input aria-label="Your name" class="style-guide-form-input w-input" data-name="Name" id="name" maxlength="256" name="name" placeholder="" type="text"/></div>
+<div class="style-guide-form-field"><label class="style-guide-form-label" for="email">Email <span class="style-guide-form-required">*</span></label><input aria-describedby="style-guide-email-error" aria-invalid="true" aria-label="Email" class="style-guide-form-input is-invalid w-input" data-name="Email" id="email" maxlength="256" name="email" placeholder="" required="" type="email"/><span class="style-guide-form-error" id="style-guide-email-error">Please check this field.</span></div>
+<div class="style-guide-form-field is-span"><span class="style-guide-form-label">Services — multi select</span>
+<div class="style-guide-chipset">
+<div class="style-guide-chip-button is-active">Brand identity</div>
+<div class="style-guide-chip-button">Website</div>
+<div class="style-guide-chip-button">Product design</div>
+<div class="style-guide-chip-button">Campaign</div>
+</div>
+</div>
+<div class="style-guide-form-field is-span"><span class="style-guide-form-label">Budget — single select</span>
+<div class="style-guide-chipset">
+<div class="style-guide-chip-button">$15–30k</div>
+<div class="style-guide-chip-button is-active">$30–60k</div>
+<div class="style-guide-chip-button">$60k+</div>
+</div>
+</div>
+<div class="style-guide-form-field is-span"><label class="style-guide-form-label" for="style-guide-details">Project details</label><textarea aria-label="Project details" class="style-guide-form-input is-textarea w-input" data-name="Project details" id="style-guide-details" maxlength="5000" name="Project-details" placeholder="Example Text"></textarea></div>
+<div class="style-guide-form-field is-span"><span class="style-guide-code">.f-label · .field · textarea.field · .field[aria-invalid="true"] · .f-err · .chipset · .chipbtn[aria-pressed]</span></div><input class="button is-full w-button" data-wait="Sending..." type="submit" value="Send details"/>
+</form>
+<div class="form-success-block w-form-done">
+<div>Thanks — your details are in. We reply within one working day.</div>
+</div>
+<div class="form-error-block w-form-fail">
+<div>Something went wrong. Please check the fields and try again.</div>
+</div>
+</div>
+</section>
+<section class="section_style-guide-block" id="labels" reveal-2s="">
+<div class="section-head is-style-guide"><span class="section-head-number">[08]</span>
+<h2 class="heading-style-6">Labels &amp; tags</h2><span class="section-head-end">Micro-type</span>
+</div>
+<div class="style-guide-demo">
+<div class="style-guide-cell">
+<div class="style-guide-stage"><span class="style-guide-kicker">[ About ]</span><span class="style-guide-kicker is-accent">[ New ]</span></div>
+<div class="style-guide-type-meta"><span class="style-guide-strong">Bracket label</span><span class="style-guide-code">[ Label ]</span><span>14px, muted — accent when it flags something</span></div>
+</div>
+<div class="style-guide-cell">
+<div class="style-guide-stage"><span class="text-color-muted">[01]</span><span class="text-color-muted">[02]</span><span class="text-color-muted">[03]</span></div>
+<div class="style-guide-type-meta"><span class="style-guide-strong">Section index</span><span class="style-guide-code">.s-head .num</span><span>Numbers every section in order</span></div>
+</div>
+<div class="style-guide-cell">
+<div class="style-guide-stage"><span class="style-guide-chip">Strategy</span><span class="style-guide-chip">Identity</span><span class="style-guide-chip">Web</span></div>
+<div class="style-guide-type-meta"><span class="style-guide-strong">Chips</span><span class="style-guide-code">.chips span</span><span>Static service and topic tags</span></div>
+</div>
+<div class="style-guide-cell">
+<div class="style-guide-stage"><span class="style-guide-status"><span class="style-guide-status-dot"></span>2 slots open — Nov’26</span></div>
+<div class="style-guide-type-meta"><span class="style-guide-strong">Status pill</span><span class="style-guide-code">.avail + .dot</span><span>The only pulsing element</span></div>
+</div>
+<div class="style-guide-cell">
+<div class="style-guide-stage">
+<div class="style-guide-breadcrumb is-flat">
+<a class="style-guide-breadcrumb-link" href="/">Home</a><span>/</span><span>Style Guide</span>
+</div>
+</div>
+<div class="style-guide-type-meta"><span class="style-guide-strong">Breadcrumb</span><span class="style-guide-code">.p-crumb</span><span>Top of every inner page</span></div>
+</div>
+<div class="style-guide-cell">
+<div class="style-guide-stage"><span class="style-guide-badge is-active">Latest</span><span class="style-guide-badge">v1.0</span></div>
+<div class="style-guide-type-meta"><span class="style-guide-strong">Badge</span><span class="style-guide-code">.ug-badge</span><span>Utility pages — versions, states</span></div>
+</div>
+<div class="style-guide-cell is-wide">
+<div class="section-head is-compact"><span class="section-head-number">[04]</span><span class="heading-style-6">Section header</span><span class="section-head-end">Right-hand meta</span></div>
+<div class="style-guide-type-meta"><span class="style-guide-strong">Section header</span><span class="style-guide-code">.s-head — .num · .h6 · .end</span><span>Three-column grid; the meta drops off below 767px</span></div>
+</div>
+</div>
+</section>
+<section class="section_style-guide-block" id="dividers" reveal-2s="">
+<div class="section-head is-style-guide"><span class="section-head-number">[09]</span>
+<h2 class="heading-style-6">Dividers</h2><span class="section-head-end">Dashed by default</span>
+</div>
+<div class="style-guide-dividers">
+<div class="style-guide-divider-row">
+<div class="style-guide-type-meta"><span class="style-guide-strong">Dash</span><span class="style-guide-code is-var">--dash</span></div>
+<div class="rule-line"></div>
+</div>
+<div class="style-guide-divider-row">
+<div class="style-guide-type-meta"><span class="style-guide-strong">Dash, light</span><span class="style-guide-code">1px dashed var(--white-30)</span></div>
+<div class="rule-line is-light"></div>
+</div>
+<div class="style-guide-divider-row">
+<div class="style-guide-type-meta"><span class="style-guide-strong">Dash, accent</span><span class="style-guide-code">focus &amp; notices</span></div>
+<div class="rule-line is-accent"></div>
+</div>
+<div class="style-guide-divider-row">
+<div class="style-guide-type-meta"><span class="style-guide-strong">Vertical</span><span class="style-guide-code">.nav-sep</span></div>
+<div class="style-guide-divider-inline"><span>Work</span>
+<div class="nav-separator"></div><span>Studio</span>
+<div class="nav-separator"></div><span>Journal</span>
+</div>
+</div>
+</div>
+<p class="style-guide-note"><span class="style-guide-code">--dash: 1px dashed var(--line)</span> draws every row, header and card edge in the template. Reach for a solid line only when you need to contrast with it.</p>
+</section>
+<section class="section_style-guide-block" id="cards" reveal-2s="">
+<div class="section-head is-style-guide"><span class="section-head-number">[10]</span>
+<h2 class="heading-style-6">Cards</h2><span class="section-head-end">.book · .perk</span>
+</div>
+<div class="style-guide-demo is-cards">
+<div class="style-guide-cell is-card-start">
+<div class="style-guide-book">
+<div class="style-guide-book-mark">B°</div>
+<div class="style-guide-book-body">
+<div class="style-guide-book-who"><span class="style-guide-book-tag"><span class="style-guide-status-dot"></span>2 slots open — Nov’26</span><span class="style-guide-book-name">Rafael Matos Ferreira</span><span class="style-guide-note-small">Founder &amp; Creative Director</span></div>
+<a class="style-guide-book-cta" href="/contact-v1"><span>Book a 15-min call</span>
+<div class="style-guide-icon w-embed"><svg aria-hidden="true" fill="none" height="100%" viewbox="0 0 12 12" width="100%">
+<path d="M1 11 11 1M4 1h7v7" stroke="currentColor" stroke-width="1.4"></path>
+</svg></div>
+</a>
+</div>
+</div>
+<div class="style-guide-type-meta"><span class="style-guide-strong">Booking card</span><span class="style-guide-code">.book — .book-media · .book-who · .book-cta</span><span>Media slot shown with a monogram in place of a photo</span></div>
+</div>
+<div class="style-guide-cell is-card-stretch">
+<div class="style-guide-cell is-perk"><span class="style-guide-card-number">[ 02 ]</span>
+<div>
+<h3 class="style-guide-card-title">4-day August</h3>
+<p class="style-guide-card-text">Every August we work Monday to Thursday. Same pay, same clients, more sea.</p>
+</div>
+</div>
+<div class="style-guide-type-meta"><span class="style-guide-strong">Feature card</span><span class="style-guide-code">.perk — .n · h3 · p</span><span>Dashed border, 8px radius, accent index</span></div>
+</div>
+</div>
+</section>
+<section class="section_style-guide-block" id="accordion" reveal-2s="">
+<div class="section-head is-style-guide"><span class="section-head-number">[11]</span>
+<h2 class="heading-style-6">Accordion</h2><span class="section-head-end">[data-acc]</span>
+</div>
+<p class="style-guide-intro">Add <span class="style-guide-code">data-acc</span> to <span class="style-guide-code">.acc</span> and the script wires <span class="style-guide-code">aria-controls</span>, <span class="style-guide-code">aria-expanded</span> and <span class="style-guide-code">inert</span>. Add <span class="style-guide-code">data-multi</span> to let several items stay open; add <span class="style-guide-code">.faq</span> to drop the number column.</p>
+<div class="style-guide-accordion">
+<div class="style-guide-accordion-item"><button aria-expanded="true" class="style-guide-accordion-button" data-wf-target='[[["6afc1b96a176d032bb47e8a0","2a29859f-4104-5396-f0fa-39170ec46712"],[]]]' type="button"><span class="style-guide-accordion-number">STEP. 01</span><span class="style-guide-accordion-title">Open by default</span><span aria-hidden="true" class="style-guide-accordion-icon is-open" data-wf-target='[[["6afc1b96a176d032bb47e8a0","02210b33-5431-e872-06be-9c25a8851805"],[]]]'>+</span></button>
+<div class="style-guide-accordion-panel is-open" data-wf-target='[[["6afc1b96a176d032bb47e8a0","c590b9fb-2d75-eb8a-644e-5d98d910afa4"],[]]]'>
+<p class="style-guide-accordion-text">Give an item the <span class="style-guide-code">.open</span> class and <span class="style-guide-code">aria-expanded="true"</span> to show it on load. The plus turns 135° and fills with the accent.</p>
+</div>
+</div>
+<div class="style-guide-accordion-item"><button aria-expanded="false" class="style-guide-accordion-button" data-wf-target='[[["6afc1b96a176d032bb47e8a0","a181ae84-c1e3-4f72-02bb-7cd5f6c6e4c3"],[]]]' type="button"><span class="style-guide-accordion-number">STEP. 02</span><span class="style-guide-accordion-title">One open at a time</span><span aria-hidden="true" class="style-guide-accordion-icon">+</span></button>
+<div class="style-guide-accordion-panel">
+<p class="style-guide-accordion-text">Without <span class="style-guide-code">data-multi</span>, opening one item closes the others. Panels animate their height with a <span class="style-guide-code">grid-template-rows</span> transition — no JavaScript measuring.</p>
+</div>
+</div>
+<div class="style-guide-accordion-item"><button aria-expanded="false" class="style-guide-accordion-button" data-wf-target='[[["6afc1b96a176d032bb47e8a0","e486f509-84fc-a761-9813-7913b3005d5d"],[]]]' type="button"><span class="style-guide-accordion-number">STEP. 03</span><span class="style-guide-accordion-title">Keyboard ready</span><span aria-hidden="true" class="style-guide-accordion-icon">+</span></button>
+<div class="style-guide-accordion-panel">
+<p class="style-guide-accordion-text">Every header is a real <span class="style-guide-code">&lt;button&gt;</span>, so Tab, Enter and Space work out of the box. Closed panels are <span class="style-guide-code">inert</span> so their links can’t take focus.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="section_style-guide-block" id="motion" reveal-2s="">
+<div class="section-head is-style-guide"><span class="section-head-number">[12]</span>
+<h2 class="heading-style-6">Motion</h2><span class="section-head-end">Quiet by design</span>
+</div>
+<div class="style-guide-demo is-motion">
+<div class="style-guide-cell is-motion"><span class="style-guide-kicker">[ GSAP 3.12.5 ]</span>
+<div>
+<h3 class="style-guide-card-title">GSAP + ScrollTrigger</h3>
+<p class="style-guide-card-text">Opt-in through <span class="style-guide-code">data-anim</span>: <span class="style-guide-code">lines</span>, <span class="style-guide-code">chars</span>, <span class="style-guide-code">scrub</span>, <span class="style-guide-code">fade-up</span>, <span class="style-guide-code">stagger</span>, <span class="style-guide-code">img</span>, <span class="style-guide-code">parallax</span>, plus <span class="style-guide-code">data-count</span> for numbers.</p>
+</div>
+</div>
+<div class="style-guide-cell is-motion"><span class="style-guide-kicker">[ Lenis 1.1.14 ]</span>
+<div>
+<h3 class="style-guide-card-title">Lenis smooth scroll</h3>
+<p class="style-guide-card-text">Runs at <span class="style-guide-code">lerp: 0.1</span> on GSAP’s ticker and keeps ScrollTrigger in sync. Anchor links scroll through Lenis; the mobile menu pauses it.</p>
+</div>
+</div>
+<div class="style-guide-cell is-motion"><span class="style-guide-kicker is-accent">[ Accessibility ]</span>
+<div>
+<h3 class="style-guide-card-title">Reduced motion respected</h3>
+<p class="style-guide-card-text">With <span class="style-guide-code">prefers-reduced-motion: reduce</span>, the script skips GSAP and Lenis, shows every element at once and swaps the hero video for a still.</p>
+</div>
+</div>
+<div class="style-guide-cell is-wide is-auto">
+<div class="style-guide-type-meta"><span class="style-guide-strong">Easing</span><span class="style-guide-code is-var">--ease: cubic-bezier(.65, 0, .35, 1)</span><span>Used for menus, accordions and link underlines. Hover states change colour only — nothing lifts, scales or zooms.</span></div>
+</div>
+</div>
+</section>
+</div>
+</div>
+</div>

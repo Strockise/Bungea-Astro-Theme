@@ -1,0 +1,14 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CtaBand from '../components/CtaBand.astro';
+import PageHero from '../components/sections/services/PageHero.astro';
+import ServicesDetails from '../components/sections/services/ServicesDetails.astro';
+import HowWork from '../components/sections/services/HowWork.astro';
+---
+
+<BaseLayout title="Services" description="Brand identity, digital design, product design, campaigns and development: five disciplines, one senior team. Hire us for one, or let them work together." mainId="main">
+  <PageHero />
+  <ServicesDetails />
+  <HowWork />
+  <CtaBand primary={{"href": "/contact-v1", "text": "Start a project"}} secondary={{"href": "/pricing", "text": "See pricing"}}>Not sure where to start? <span class="text-color-muted">Most clients begin with a</span> <span class="text-color-accent">brand sprint.</span></CtaBand>
+</BaseLayout>

@@ -1,0 +1,28 @@
+---
+import { formatDate, type BlogPost } from '../../../lib/strapi';
+
+interface Props {
+  post: BlogPost;
+}
+const { post } = Astro.props;
+const author = post.author;
+---
+
+<div class="container-main is-article-head">
+<div class="journal-meta">
+<p class="journal-meta-text">{post.category}</p>
+<p class="journal-meta-text">/</p>
+<p class="journal-meta-text">{formatDate(post.publishedDate)}</p>
+<p class="journal-meta-text">/</p>
+<p class="journal-meta-text">{post.readTime}</p>
+</div>
+<h1 class="article-title">{post.title}</h1>
+{author && (
+<div class="article-byline"><img alt={author.image?.alternativeText || author.name} class="article-byline-image" loading="lazy" src={author.image?.url}/>
+<div>
+<p class="article-byline-name">{author.name}</p>
+<p class="article-byline-role">{author.role}</p>
+</div>
+</div>
+)}
+</div>

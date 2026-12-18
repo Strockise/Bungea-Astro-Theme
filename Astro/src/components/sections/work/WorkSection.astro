@@ -1,0 +1,67 @@
+---
+/**
+ * Work page grid: every published project from Strapi, in `sortOrder`.
+ * The chips filter the grid by project category (counts come from the content).
+ */
+import WorkCard from '../../cms/WorkCard.astro';
+import DynEmpty from '../../cms/DynEmpty.astro';
+import { getProjects } from '../../../lib/strapi';
+
+const projects = await getProjects();
+/** The template's chips (always shown, as in the design); other categories are added after them. */
+const ORDER = ['Brand', 'Digital', 'Product', 'Campaign', 'Development'];
+const present = [...new Set(projects.map((p) => p.category).filter((c): c is string => !!c))];
+const categories = [...ORDER, ...present.filter((c) => !ORDER.includes(c))];
+const count = (category: string) => projects.filter((p) => p.category === category).length;
+const status = (n: number) => `Showing ${n} ${n === 1 ? 'item' : 'items'}`;
+---
+
+<section class="work-section" data-work-filter>
+<div class="container-main">
+<div class="work-filter">
+<div aria-label="Filter projects" class="work-chips" role="group">
+<a class="work-chip is-active w-button" href="#" type="button" role="button" aria-pressed="true" data-filter="">All <sup class="work-chip-count">{projects.length}</sup></a>
+{categories.map((category) => (
+<a class="work-chip w-button" href="#" type="button" role="button" aria-pressed="false" data-filter={category}>{category} <sup class="work-chip-count">{count(category)}</sup></a>
+))}
+</div>
+<p class="work-status" aria-live="polite">{status(projects.length)}</p>
+</div>
+<div class="work-grid-wrap">
+<div class="w-dyn-list">
+{projects.length ? (
+<div class="work-grid-list w-dyn-items" role="list">
+{projects.map((project) => <WorkCard project={project} />)}
+</div>
+) : <DynEmpty />}
+</div>
+</div>
+</div>
+</section>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-work-filter]').forEach((section) => {
+    const chips = section.querySelectorAll<HTMLAnchorElement>('.work-chip');
+    const items = section.querySelectorAll<HTMLElement>('.work-item');
+    const status = section.querySelector('.work-status');
+    chips.forEach((chip) =>
+      chip.addEventListener('click', (event) => {
+        event.preventDefault();
+        const filter = chip.dataset.filter ?? '';
+        chips.forEach((c) => {
+          const active = c === chip;
+          c.classList.toggle('is-active', active);
+          c.setAttribute('aria-pressed', String(active));
+        });
+        let shown = 0;
+        items.forEach((item) => {
+          const match = !filter || item.dataset.category === filter;
+          item.style.display = match ? '' : 'none';
+          if (match) shown += 1;
+        });
+        if (status) status.textContent = `Showing ${shown} ${shown === 1 ? 'item' : 'items'}`;
+        window.dispatchEvent(new Event('resize'));
+      }),
+    );
+  });
+</script>

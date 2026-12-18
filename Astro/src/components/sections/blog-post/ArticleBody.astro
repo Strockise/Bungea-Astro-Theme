@@ -1,0 +1,30 @@
+---
+/** Share links, the rich-text body (Strapi Blocks) and the author card. */
+import { renderBlocks } from '../../../lib/blocks';
+import type { BlogPost } from '../../../lib/strapi';
+
+interface Props {
+  post: BlogPost;
+}
+const { post } = Astro.props;
+const author = post.author;
+---
+
+<div class="container-main is-article-layout">
+<div class="article-aside">
+<p class="article-byline-role">Share</p>
+<a class="article-aside-link" href="https://linkedin.com">LinkedIn</a>
+<a class="article-aside-link" href="https://x.com">X.COM</a>
+</div>
+<div class="article-column">
+<div class="article-body w-richtext" set:html={renderBlocks(post.body)}></div>
+{author && (
+<div class="article-author"><img alt={author.image?.alternativeText || author.name} class="article-author-image" loading="lazy" src={author.image?.url}/>
+<div>
+<p class="article-byline-name">{author.name}</p>
+<p class="article-author-bio">{author.bio}</p>
+</div>
+</div>
+)}
+</div>
+</div>

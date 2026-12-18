@@ -1,0 +1,87 @@
+---
+/**
+ * Site header: logo, primary links, the "Pages" mega menu and the mobile burger.
+ * The burger, the menu panel and the scrolled state are animated by the interaction
+ * runtime (/js/site.js), which finds the burger lines through their `data-wf-target` ids.
+ */
+import Button from './Button.astro';
+import { linkAttrs } from '../lib/current';
+
+const path = Astro.url.pathname;
+
+const primary = [
+  { href: '/work', label: 'Work' },
+  { href: '/about-v1', label: 'Studio' },
+  { href: '/services', label: 'Services' },
+  { href: '/pricing', label: 'Pricing' },
+  { href: '/journal', label: 'Journal' },
+];
+
+const mega = [
+  { heading: 'Home versions', links: [{ href: '/', label: 'Home V1' }, { href: '/home-v2', label: 'Home V2' }, { href: '/home-v3', label: 'Home V3' }] },
+  { heading: 'About versions', links: [{ href: '/about-v1', label: 'About V1' }, { href: '/about-v2', label: 'About V2' }, { href: '/about-v3', label: 'About V3' }] },
+  { heading: 'Contact versions', links: [{ href: '/contact-v1', label: 'Contact V1' }, { href: '/contact-v2', label: 'Contact V2' }, { href: '/contact-v3', label: 'Contact V3' }] },
+  { heading: 'Explore', links: [{ href: '/work', label: 'Work' }, { href: '/projects/fieldnote', label: 'Case study' }, { href: '/services', label: 'Services' }, { href: '/pricing', label: 'Pricing' }] },
+  { heading: 'More', links: [{ href: '/journal', label: 'Journal' }, { href: '/blog/brand-at-scale', label: 'Article' }, { href: '/careers', label: 'Careers' }, { href: '/404', label: '404' }] },
+];
+
+/** Interaction ids of the three burger lines (component id, element id). */
+const burgerTargets = ['c036', 'c037', 'c038'].map(
+  (id) => `[[["70865eab-b1ed-a8b0-2df9-de191756bfd6","70865eab-b1ed-a8b0-2df9-de191756${id}"],["82088e0c-a0c4-80c6-7607-65906d09b855"]]]`,
+);
+---
+
+<header class="navbar" data-wf-component-id="70865eab-b1ed-a8b0-2df9-de191756bfd6" data-wf-variant-state="base">
+<div class="container-main">
+<div class="navbar-content">
+<a aria-label="Bungea home" {...linkAttrs('/', path, 'nav-logo-link w-inline-block')}><img alt="Bungea logo" class="nav-logo-image" loading="lazy" src="/images/bungea-logo.svg" /></a>
+<nav aria-label="Primary" class="nav-menu" id="menu">
+{primary.map((link) => (
+  <>
+<a {...linkAttrs(link.href, path, 'nav-link')}>{link.label}</a>
+<div aria-hidden="true" class="nav-separator"></div>
+  </>
+))}
+<div class="nav-dropdown w-dropdown" data-delay="0" data-hover="false">
+<div class="nav-dropdown-toggle w-dropdown-toggle">
+<div class="nav-dropdown-label">Pages</div>
+<div class="nav-dropdown-icon w-embed"><svg aria-hidden="true" fill="none" height="100%" viewBox="0 0 10 10" width="100%">
+<path d="M1 3.5 5 7l4-3.5" stroke="currentColor" stroke-width="1.4"></path>
+</svg></div>
+</div>
+<nav class="nav-dropdown-list w-dropdown-list">
+<div class="nav-mega-bridge"></div>
+<div class="container-main">
+<div class="nav-mega-grid">
+{mega.map((group) => (
+<div>
+<p class="nav-mega-heading">{group.heading}</p>
+<div class="nav-mega-list">
+{group.links.map((link) => <a {...linkAttrs(link.href, path, 'nav-mega-link')}>{link.label}</a>)}
+</div>
+</div>
+))}
+<a {...linkAttrs('/layouts', path, 'nav-mega-feature w-inline-block')}>
+<div class="nav-mega-figure"><img alt="Cantilevered concrete building against a pale sky" class="nav-mega-image" loading="lazy" sizes="(max-width: 767px) 100vw, (max-width: 991px) 194px, (max-width: 1279px) 20vw, (max-width: 1919px) 21vw, 390px" src="/images/bungea-mega-layouts.webp" srcset="/images/bungea-mega-layouts-p-500.webp 500w, /images/bungea-mega-layouts.webp 600w" /></div>
+<div>
+<div class="nav-mega-feature-title">All layouts</div>
+<div class="nav-mega-feature-text">Nine page versions — Home, About and Contact.</div>
+</div>
+</a>
+</div>
+</div>
+</nav>
+</div>
+<div class="nav-menu-button">
+<Button href="/contact-v1" text="Book a 15-min call" />
+</div>
+</nav>
+<div class="nav-right">
+<div class="nav-cta-block">
+<Button href="/contact-v1" text="Let’s Talk" />
+</div><button aria-controls="menu" aria-label="Open or close menu" class="nav-burger" type="button">{burgerTargets.map((target) => <span class="nav-burger-line" data-wf-target={target}></span>)}</button>
+</div>
+</div>
+</div>
+<div aria-hidden="true" class="navbar is-scrolled is-ix-holder"></div>
+</header>

@@ -1,0 +1,28 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CtaBand from '../components/CtaBand.astro';
+import PageHero from '../components/sections/about-v1/PageHero.astro';
+import Manifesto from '../components/sections/about-v1/Manifesto.astro';
+import ByNumbers from '../components/sections/about-v1/ByNumbers.astro';
+import WhatValue from '../components/sections/about-v1/WhatValue.astro';
+import WeekAtBUNGEA from '../components/sections/about-v1/WeekAtBUNGEA.astro';
+import TenYearsBriefly from '../components/sections/about-v1/TenYearsBriefly.astro';
+import People from '../components/sections/about-v1/People.astro';
+import InsideStudio from '../components/sections/about-v1/InsideStudio.astro';
+import Recognition from '../components/sections/about-v1/Recognition.astro';
+import TwoStudios from '../components/sections/about-v1/TwoStudios.astro';
+---
+
+<BaseLayout title="About V1" description="Meet the Bungea studio: twelve senior designers and developers across New York and Toronto building brands, websites and digital products together since 2016." mainId="main">
+  <PageHero />
+  <Manifesto />
+  <ByNumbers />
+  <WhatValue />
+  <WeekAtBUNGEA />
+  <TenYearsBriefly />
+  <People />
+  <InsideStudio />
+  <Recognition />
+  <TwoStudios />
+  <CtaBand primary={{"href": "/contact-v1", "text": "Start a project"}} secondary={{"href": "/careers", "text": "Open roles"}}>Want to work <span class="text-color-accent">with</span> us<br/>or <span class="text-color-muted">at</span> BUNGEA°?</CtaBand>
+</BaseLayout>

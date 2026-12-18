@@ -1,0 +1,12 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CtaBand from '../components/CtaBand.astro';
+import PageHero from '../components/sections/changelog/PageHero.astro';
+import IsUtilityLog from '../components/sections/changelog/IsUtilityLog.astro';
+---
+
+<BaseLayout title="Changelog" description="Every release of the Bungean Astro theme, from the v1.0 launch to the v1.1 update: new page layouts, improvements and fixes. Updates are free for buyers." mainId="main" noindex>
+  <PageHero />
+  <IsUtilityLog />
+  <CtaBand primary={{"href": "/contact-v1", "text": "Get in touch"}} secondary={{"href": "/style-guide", "text": "Style guide"}}>Found something <span class="text-color-muted">we should</span> <span class="text-color-accent">fix</span>?</CtaBand>
+</BaseLayout>

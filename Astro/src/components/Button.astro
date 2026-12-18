@@ -1,0 +1,16 @@
+---
+/**
+ * The template's text button: the label slides up on hover to reveal a second copy.
+ * `variant` adds modifier classes from bungea.css (e.g. "is-ghost", "is-light", "is-full").
+ * Any other attribute (target, reveal attributes…) is passed to the link.
+ */
+interface Props {
+  href: string;
+  text: string;
+  variant?: string;
+  [attr: string]: unknown;
+}
+const { href, text, variant, ...rest } = Astro.props;
+---
+
+<a class:list={['button', variant, 'w-inline-block']} href={href} {...rest}><div class="button-text-mask"><div class="button-text">{text}</div><div aria-hidden="true" class="button-text is-hover">{text}</div></div></a>

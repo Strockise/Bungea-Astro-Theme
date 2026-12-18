@@ -1,0 +1,15 @@
+# Source material used for the conversion, not part of the theme
+/Template/
+/CMS/
+/SKILL.md
+
+# Dependencies, builds, secrets (also covered by each project's own .gitignore)
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.local.json
+Strapi/.strapi-updater.json
+.DS_Store
+Thumbs.db

@@ -1,0 +1,14 @@
+/* Background videos: the fallback image is only shown to visitors who prefer reduced motion. */
+[data-wf-bgvideo-fallback-img] {
+  display: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-wf-bgvideo-fallback-img] {
+    position: absolute;
+    z-index: -100;
+    display: inline-block;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+  }
+}

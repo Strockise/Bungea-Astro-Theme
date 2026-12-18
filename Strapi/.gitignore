@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Build output and caches
+build/
+dist/
+.strapi/
+.cache/
+exports/
+
+# Local database and uploads (seed with `npm run seed`)
+.tmp/
+public/uploads/*
+!public/uploads/.gitkeep
+
+# Secrets
+.env
+.env.*
+!.env.example
+.admin-credentials.local.json
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

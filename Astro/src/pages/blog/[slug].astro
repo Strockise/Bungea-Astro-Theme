@@ -1,0 +1,26 @@
+---
+/** Blog post page, one per published Strapi blog post: /blog/<slug>. */
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ArticleHead from '../../components/sections/blog-post/ArticleHead.astro';
+import ArticleCover from '../../components/sections/blog-post/ArticleCover.astro';
+import ArticleBody from '../../components/sections/blog-post/ArticleBody.astro';
+import ArticleRelated from '../../components/sections/blog-post/ArticleRelated.astro';
+import { getBlogPosts, type BlogPost } from '../../lib/strapi';
+
+export async function getStaticPaths() {
+  const posts = await getBlogPosts();
+  return posts.map((post) => ({ params: { slug: post.slug }, props: { post } }));
+}
+
+interface Props {
+  post: BlogPost;
+}
+const { post } = Astro.props;
+---
+
+<BaseLayout title={post.seoTitle || post.title} description={post.metaDescription || post.excerpt || undefined} image={post.ogImage?.url ?? post.coverImage?.url} mainTag="div">
+  <ArticleHead post={post} />
+  <ArticleCover post={post} />
+  <ArticleBody post={post} />
+  <ArticleRelated post={post} />
+</BaseLayout>

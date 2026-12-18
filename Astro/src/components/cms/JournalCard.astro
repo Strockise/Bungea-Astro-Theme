@@ -1,0 +1,25 @@
+---
+/** Journal post card: used by the journal grid and the "Keep reading" list on each post. */
+import { blogUrl, formatDate, type BlogPost } from '../../lib/strapi';
+
+interface Props {
+  post: BlogPost;
+}
+const { post } = Astro.props;
+const href = blogUrl(post);
+---
+
+<div class="w-dyn-item" role="listitem">
+<div class="journal-card">
+<a class="journal-card-media w-inline-block" href={href}><img alt={post.coverImage?.alternativeText ?? ''} class="journal-card-image" loading="lazy" src={post.coverImage?.url}/></a>
+<div class="journal-meta">
+<p class="journal-meta-text">{post.category}</p>
+<p class="journal-meta-text">/</p>
+<p class="journal-meta-text">{formatDate(post.publishedDate)}</p>
+</div>
+<a class="journal-card-link w-inline-block" href={href}>
+<h3 class="journal-card-title">{post.title}</h3>
+</a>
+<p class="journal-card-excerpt">{post.excerpt}</p>
+</div>
+</div>

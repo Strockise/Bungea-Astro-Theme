@@ -1,0 +1,20 @@
+---
+/** Project card of the Work page grid. `data-category` drives the filter chips. */
+import { projectUrl, type Project } from '../../lib/strapi';
+
+interface Props {
+  project: Project;
+}
+const { project } = Astro.props;
+---
+
+<div class="work-item w-dyn-item" role="listitem" data-category={project.category}>
+<a class="work-card w-inline-block" href={projectUrl(project)}>
+<div class="work-card-img"><img alt={project.name} class="work-card-image" loading="lazy" src={project.coverImage?.url}/></div>
+<div class="work-card-cap">
+<h2 class="work-card-title">{project.name}</h2>
+<p class="work-card-year">{project.year}</p>
+<p class="work-card-disc">{project.discipline}</p>
+</div>
+</a>
+</div>

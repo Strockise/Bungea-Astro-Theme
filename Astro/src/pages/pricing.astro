@@ -1,0 +1,16 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CtaBand from '../components/CtaBand.astro';
+import PageHero from '../components/sections/pricing/PageHero.astro';
+import Plans from '../components/sections/pricing/Plans.astro';
+import ComparePlans from '../components/sections/pricing/ComparePlans.astro';
+import PricingQuestions from '../components/sections/pricing/PricingQuestions.astro';
+---
+
+<BaseLayout title="Pricing" description="Transparent Bungea pricing: monthly design retainers from $6,800 or fixed-scope projects from $12,000. Compare plans, switch billing and read the FAQ." mainId="main">
+  <PageHero />
+  <Plans />
+  <ComparePlans />
+  <PricingQuestions />
+  <CtaBand primary={{"href": "/contact-v1", "text": "Book a 15-min call"}} secondary={{"href": "/work", "text": "See our work"}}>Ready when you are. <span class="text-color-muted">Next slot opens</span> <span class="text-color-accent">November.</span></CtaBand>
+</BaseLayout>
